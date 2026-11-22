@@ -1,8 +1,33 @@
 {
   "product": "yume",
-  "latest": "0.54.0",
+  "latest": "0.55.0",
   "baseUrl": "https://github.com/aofp/yume/releases/download/",
   "releases": [
+    {
+      "version": "0.55.0",
+      "date": "2026-11-22",
+      "notes": "b9c480b8 release 0.55.0: yume router (quick/smart, haiku rates each message 1-100 and picks the level, codex helpers via WorkerTask), routed-turn row and per-model footer cost, resizable pane columns, quiet mode next to fullscreen games, compositor leak guard, claude analytics that read every transcript, chat row spacing and terminal footer, TypeScript 7",
+      "downloads": {
+        "linux_rpm_arm": "yume-0.55.0-1.aarch64.rpm",
+        "linux_rpm": "yume-0.55.0-1.x86_64.rpm",
+        "linux_deb": "yume_0.55.0_amd64.deb",
+        "windows_arm": "yume_0.55.0_arm64-setup.exe",
+        "linux_deb_arm": "yume_0.55.0_arm64.deb",
+        "mac_arm": "yume_0.55.0_arm64.pkg",
+        "windows": "yume_0.55.0_x64-setup.exe",
+        "mac": "yume_0.55.0_x64.pkg"
+      },
+      "checksums": {
+        "linux_rpm_arm": "bdd8b219e5734fe4041cdc5acea10fada7114a26e2c895aadc985fba5a0a48b7",
+        "linux_rpm": "fbc229cd5b255c9a5dc7bae6dbe118b303606c8bfe7aa0a5fdd016b4996d42cf",
+        "linux_deb": "cce23daa2f78a898bcecbfe2df3b3efa75cbed29828ca1184060255dc1137041",
+        "windows_arm": "30c7cf2493615faf9ae6f0b86915271f63572238a86999e10164dbf4af6d88bc",
+        "linux_deb_arm": "3399178a0919e1ebade82be1f9608bfedeb3631f5df2b6829718fa955bf09c60",
+        "mac_arm": "29f157bdceb05a438550f7dd87dc7d08505e136156f55451b188b2db3531dedb",
+        "windows": "2dab5707fc0486e41d98ba003a5f2f85e35c04b38b41b2d3ed5eab8262d848d2",
+        "mac": "e86e23f64463b66a8b638d5f9a7644c5fd2d00e727499b2547d454d72632e410"
+      }
+    },
     {
       "version": "0.54.0",
       "date": "2026-11-11",
