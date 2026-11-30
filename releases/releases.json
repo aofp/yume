@@ -1,8 +1,33 @@
 {
   "product": "yume",
-  "latest": "0.55.0",
+  "latest": "0.57.0",
   "baseUrl": "https://github.com/aofp/yume/releases/download/",
   "releases": [
+    {
+      "version": "0.57.0",
+      "date": "2026-11-30",
+      "notes": "13e956fc release 0.57.0: editable lo, med and high router ladders, codex 6.2 models, streamlined settings and chat, and smarter loop pacing",
+      "downloads": {
+        "linux_rpm_arm": "yume-0.57.0-1.aarch64.rpm",
+        "linux_rpm": "yume-0.57.0-1.x86_64.rpm",
+        "linux_deb": "yume_0.57.0_amd64.deb",
+        "windows_arm": "yume_0.57.0_arm64-setup.exe",
+        "linux_deb_arm": "yume_0.57.0_arm64.deb",
+        "mac_arm": "yume_0.57.0_arm64.pkg",
+        "windows": "yume_0.57.0_x64-setup.exe",
+        "mac": "yume_0.57.0_x64.pkg"
+      },
+      "checksums": {
+        "linux_rpm_arm": "1831b7ac73f1fd0cb05872fb4765b818889239895b4986f0e9081dd04bee2550",
+        "linux_rpm": "bb34d13d53dd302d2d01709c5961647a2c5d20584f62025fe11ffe7bd575773e",
+        "linux_deb": "e7c7a508c6a74e5e16cf61f3dc7f3be8617783120145dbdc0f02e4c0905e2bbe",
+        "windows_arm": "49a48dddf6cd2d793b3e2bfec936b835f08b69101fadfb5cc1a692bd0a81b758",
+        "linux_deb_arm": "ea864c695a6c564762eedcdfe65d412cc82955b925c202040fd309c30a968046",
+        "mac_arm": "d235dcc5bf72962fd3810feb18d76b652240a74b9cc36016954735cd5bd6a5b1",
+        "windows": "a609dd673267e120c37f26c30b956b7815c2439704a2d59c349b85cc8238b44c",
+        "mac": "ca30bcb1cfbcdbec42adbbdfcfb2b52fae7a04f2c52effdbefc42b593e52ad83"
+      }
+    },
     {
       "version": "0.55.0",
       "date": "2026-11-22",
