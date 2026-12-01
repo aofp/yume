@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Model routing in the Yume desktop guide.">
+  <title>Model routing · Yume</title>
+  <link rel="icon" href="../assets/yume.png">
+  <link rel="stylesheet" href="../site.css">
+  <script defer src="../site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-width header-inner">
+      <a href="../" class="brand"><img src="../assets/yume.png" width="32" height="32" alt="">yume</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../#features">Workflows</a>
+        <a href="../gallery/">Gallery</a>
+        <a href="./" aria-current="page">Docs</a>
+      </nav>
+      <a href="../#releases" class="button button-small">Download <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+  <div class="site-width guide-layout">
+    <nav class="guide-nav" aria-label="Guide">
+      <a href="./">Guide home</a>
+      <a href="getting-started.html">Getting started</a>
+      <a href="features.html">Workspaces and chat</a>
+      <a href="router.html" aria-current="page">Model routing</a>
+      <a href="background-work.html">Background work</a>
+      <a href="providers.html">Providers and usage</a>
+      <a href="faq.html">Troubleshooting</a>
+      <a href="changelog.html">Release notes</a>
+      <a href="technical.html">Technical notes</a>
+    </nav>
+    <main id="main" class="guide-article">
+<h1>Model routing</h1>
+<p>The <strong>yume</strong> selection lets you choose a route for a tab. Yume estimates each request’s difficulty on a 1–100 scale, then uses the route’s model and thinking bands, provider availability, and account usage to pick a turn. Pin a specific model in <strong>Model &amp; tools</strong> when the task calls for a fixed choice.</p>
+<p><img src="../assets/screenshots/router.webp" alt="Yume router builder with model ladders, thinking bands, and helper pools" /></p>
+<h2>Choose a route</h2>
+<p><strong>lo</strong>, <strong>med</strong>, and <strong>high</strong> are the initial route names. A mode can have its own model ladder, thinking range, and pool for helpers and lookups. Start with <strong>med</strong> for everyday work. Right-click the model selector to cycle the visible routes, or use <code>/effort med</code>. A tab remembers its route.</p>
+<p>The router uses Claude and Codex when their CLIs and models are enabled. A new conversation can start with either provider. An existing chat keeps its provider in place. If its account reaches the router’s cap and the other account can take the turn, Yume can continue in a new tab and tells you where it went. You can select Gemini or Kiro directly in the model picker.</p>
+<h2>Edit the ladder</h2>
+<ol>
+<li>Open <strong>Model &amp; tools → edit</strong>, or search the command palette for <strong>configure the yume router</strong>.</li>
+<li>Load a preset with <strong>A</strong>, <strong>B</strong>, or <strong>C</strong>. Choose <strong>U</strong> to start with your own ladder. A visible custom route needs at least one enabled model.</li>
+<li>Drag a model tier into the ladder. A tier follows the newest enabled model of that tier. Open <strong>versions</strong> to pin a particular version.</li>
+<li>Drag the model or thinking dividers to change their ranges. The arrow keys move a focused divider. Double-click it to even out that band.</li>
+<li>Add models to the <strong>helpers</strong> row to control which models can scout, build, review, or handle small lookups. Save the preset to keep the edits in that slot.</li>
+</ol>
+<p>You can rename a route and hide it from the selector. Router edits sync across Yume windows.</p>
+<h2>Read the route row</h2>
+<p>Open the route row beneath your prompt to see its difficulty rating, model choice, thinking, and the usage or rule that influenced the decision. It also shows eligible helpers. The footer shows the models that worked on the turn and their reported or estimated costs. A listed helper is available to the turn and appears in its costs only when it does work.</p>
+    </main>
+  </div>
+  <footer class="site-footer site-width">
+    <a href="../" class="brand"><img src="../assets/yume.png" width="26" height="26" alt="">yume</a>
+    <nav aria-label="Resources">
+      <a href="https://github.com/aofp/yume/releases">Releases</a>
+      <a href="https://github.com/aofp/yume/issues">Issues</a>
+      <a href="https://discord.gg/RhWVqCUnCc">Discord</a>
+    </nav>
+  </footer>
+</body>
+</html>

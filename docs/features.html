@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Workspaces and chat in the Yume desktop guide.">
+  <title>Workspaces and chat · Yume</title>
+  <link rel="icon" href="../assets/yume.png">
+  <link rel="stylesheet" href="../site.css">
+  <script defer src="../site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-width header-inner">
+      <a href="../" class="brand"><img src="../assets/yume.png" width="32" height="32" alt="">yume</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../#features">Workflows</a>
+        <a href="../gallery/">Gallery</a>
+        <a href="./" aria-current="page">Docs</a>
+      </nav>
+      <a href="../#releases" class="button button-small">Download <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+  <div class="site-width guide-layout">
+    <nav class="guide-nav" aria-label="Guide">
+      <a href="./">Guide home</a>
+      <a href="getting-started.html">Getting started</a>
+      <a href="features.html" aria-current="page">Workspaces and chat</a>
+      <a href="router.html">Model routing</a>
+      <a href="background-work.html">Background work</a>
+      <a href="providers.html">Providers and usage</a>
+      <a href="faq.html">Troubleshooting</a>
+      <a href="changelog.html">Release notes</a>
+      <a href="technical.html">Technical notes</a>
+    </nav>
+    <main id="main" class="guide-article">
+<h1>Workspaces and chat</h1>
+<h2>Keep related work in view</h2>
+<p>Open a new tab with <strong>Ctrl+T</strong> (<strong>Cmd+T</strong> on macOS). A tab holds its own project, conversation, provider, and model selection. Drag a tab to a docking zone to put it beside or below another session. <strong>F8</strong> distributes tabs into panes and <strong>F7</strong> combines them. Drag a column divider to resize both rows in that column. Double-click the divider to reset its width.</p>
+<p>Search <strong>new parallel session (worktree)</strong> in the command palette to open a separate checkout of the current repository. Give the new tab its own task or use it for a review while keeping the original checkout open. Yume removes a clean session worktree when you close it. It keeps worktrees with uncommitted changes or unique commits and tells you where the work was kept.</p>
+<h2>Follow a turn</h2>
+<p>The transcript streams answer text and available thinking. Consecutive reads and searches can fold into one row. Open it to see each call. Edit rows show line changes, terminal rows keep output and elapsed time together, and running agents show their latest activity at the bottom of the transcript. A turn footer reports duration, usage or cost details when available.</p>
+<p>Use <strong>Ctrl+F</strong> (<strong>Cmd+F</strong> on macOS) to find text in the current chat. Scroll up to read an earlier turn and use the new-message counter to return to the bottom. Drop an image into the composer to attach it or use <code>@</code> to refer to a project file. When an agent needs a choice, answer its question inline.</p>
+<h2>Review files and Git changes</h2>
+<p>Open <strong>Files</strong> to browse the project tree and preview code, images, PDFs, audio, or video. Open <strong>Git</strong> for staged and unstaged files and the current branch. Inspect the diff, then stage, unstage, commit, push, or switch branches from the Git panel. Write actions pause while the session is streaming or running a shell command.</p>
+<p>Open the instruction editor to work on <code>CLAUDE.md</code> in a Claude session or <code>AGENTS.md</code> in a Codex session. Open <strong>Session changes</strong> from the palette to inspect edits recorded for the current conversation. When a rollback is available, the dialog shows the scope and any known conflicts before you choose what to restore.</p>
+<h2>Reopen earlier work</h2>
+<p><strong>Ctrl+J</strong> (<strong>Cmd+J</strong> on macOS) opens the projects and sessions browser. Open a project’s conversation list, then use <strong>Ctrl+F</strong> (<strong>Cmd+F</strong> on macOS) to find a conversation by title or matching text. Recent conversations are also available on the welcome screen and through the resume picker.</p>
+<p>After a crash or page reload, Yume can reopen the tabs, conversations, and pane layout it recorded. If the CLI survived, the tab follows its saved transcript and offers a stop action. New messages in that tab wait until the recovered run ends.</p>
+<h2>Make room in a long conversation</h2>
+<p>The context meter shows how much of the current model’s window is in use. For Claude sessions, <strong>Ctrl+M</strong> (<strong>Cmd+M</strong> on macOS) requests a compaction. A Claude agent can also use <strong>SelfCompact</strong> at a milestone to resume in a new conversation with a summary. Continued tabs keep the original title with a part number, such as <code>fix login [2]</code>. Codex offers its own native history compaction action in <strong>Model &amp; tools</strong>.</p>
+<p>Use <strong>Settings → Appearance</strong> or search the palette for <code>theme</code>, <code>font size</code>, or <code>line height</code>. Keyboard shortcuts, Vim mode, display scaling, fonts, and seven interface languages are available in the app.</p>
+    </main>
+  </div>
+  <footer class="site-footer site-width">
+    <a href="../" class="brand"><img src="../assets/yume.png" width="26" height="26" alt="">yume</a>
+    <nav aria-label="Resources">
+      <a href="https://github.com/aofp/yume/releases">Releases</a>
+      <a href="https://github.com/aofp/yume/issues">Issues</a>
+      <a href="https://discord.gg/RhWVqCUnCc">Discord</a>
+    </nav>
+  </footer>
+</body>
+</html>

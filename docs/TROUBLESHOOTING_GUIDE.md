@@ -1,5 +1,7 @@
 # Yume Complete Troubleshooting Guide
 
+> Archived guide for 0.37. Use the [current troubleshooting guide](https://aofp.github.io/yume/docs/faq.html) for installation, login, usage, and recovery.
+
 **Version:** 0.37.0
 **Last Updated:** February 18, 2026
 **Platforms:** macOS, Windows, Linux

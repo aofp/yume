@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Troubleshooting in the Yume desktop guide.">
+  <title>Troubleshooting · Yume</title>
+  <link rel="icon" href="../assets/yume.png">
+  <link rel="stylesheet" href="../site.css">
+  <script defer src="../site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-width header-inner">
+      <a href="../" class="brand"><img src="../assets/yume.png" width="32" height="32" alt="">yume</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../#features">Workflows</a>
+        <a href="../gallery/">Gallery</a>
+        <a href="./" aria-current="page">Docs</a>
+      </nav>
+      <a href="../#releases" class="button button-small">Download <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+  <div class="site-width guide-layout">
+    <nav class="guide-nav" aria-label="Guide">
+      <a href="./">Guide home</a>
+      <a href="getting-started.html">Getting started</a>
+      <a href="features.html">Workspaces and chat</a>
+      <a href="router.html">Model routing</a>
+      <a href="background-work.html">Background work</a>
+      <a href="providers.html">Providers and usage</a>
+      <a href="faq.html" aria-current="page">Troubleshooting</a>
+      <a href="changelog.html">Release notes</a>
+      <a href="technical.html">Technical notes</a>
+    </nav>
+    <main id="main" class="guide-article">
+<h1>Troubleshooting</h1>
+<h2>Yume can’t find my CLI</h2>
+<p>Open a terminal and check that the provider CLI launches with your normal account. In <strong>Settings → Providers</strong>, refresh detection or set the executable path manually. Restart Yume if you just installed a CLI and its installer updated your PATH. For a CLI version that cannot run a selected model, update the CLI or choose a compatible model.</p>
+<h2>Claude says I need to sign in</h2>
+<p>Use the sign-in dialog in Yume or run <code>claude auth login</code> from your terminal, then try the message again. When Yume offers a choice between subscription and API credentials, select the account you intend to use. You can keep different authentication settings on a remote SSH host.</p>
+<h2>My draft won’t send</h2>
+<p>Check the context bar for a provider limit or a recovered run. For a Claude 5-hour guard, the app keeps the draft until you can send it. For a recovered run, wait for the old CLI to finish or use <strong>stop it</strong> in the recovery banner. A chat with a pinned provider can be forked to another enabled provider if you want to continue elsewhere.</p>
+<h2>A Claude usage meter is missing</h2>
+<p>The usage display follows what the CLI reports for your plan. Some Claude accounts have no 5-hour meter. A missing usage reading can also mean the first refresh is still pending. Try the CLI’s <code>/usage</code> view to check what the provider currently reports.</p>
+<h2>The Linux window disappears as I hover</h2>
+<p>Update to Yume 0.53.1 or newer, quit Yume completely, and launch it normally. Current Linux builds let WebKit use compositing by default. If you set <code>WEBKIT_DISABLE_COMPOSITING_MODE</code> explicitly, check your launcher or shell environment.</p>
+<h2>I can only open two tabs</h2>
+<p>The free demo includes two tabs, two panes, and one window. <a href="../#pricing">Yume Pro</a> increases those limits. Monthly and lifetime keys activate in the app. If a key stops validating, use the retry banner once you’re online.</p>
+<h2>Where can I get help?</h2>
+<p>Check <a href="https://github.com/aofp/yume/releases">the current releases</a>, join <a href="https://discord.gg/RhWVqCUnCc">Discord</a>, or <a href="https://github.com/aofp/yume/issues">open an issue</a>. Include your OS and architecture, Yume and CLI versions, and the steps that reproduce the issue. Share only the lines needed to show the error and remove account details or project content first.</p>
+    </main>
+  </div>
+  <footer class="site-footer site-width">
+    <a href="../" class="brand"><img src="../assets/yume.png" width="26" height="26" alt="">yume</a>
+    <nav aria-label="Resources">
+      <a href="https://github.com/aofp/yume/releases">Releases</a>
+      <a href="https://github.com/aofp/yume/issues">Issues</a>
+      <a href="https://discord.gg/RhWVqCUnCc">Discord</a>
+    </nav>
+  </footer>
+</body>
+</html>

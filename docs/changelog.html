@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Release notes in the Yume desktop guide.">
+  <title>Release notes · Yume</title>
+  <link rel="icon" href="../assets/yume.png">
+  <link rel="stylesheet" href="../site.css">
+  <script defer src="../site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-width header-inner">
+      <a href="../" class="brand"><img src="../assets/yume.png" width="32" height="32" alt="">yume</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../#features">Workflows</a>
+        <a href="../gallery/">Gallery</a>
+        <a href="./" aria-current="page">Docs</a>
+      </nav>
+      <a href="../#releases" class="button button-small">Download <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+  <div class="site-width guide-layout">
+    <nav class="guide-nav" aria-label="Guide">
+      <a href="./">Guide home</a>
+      <a href="getting-started.html">Getting started</a>
+      <a href="features.html">Workspaces and chat</a>
+      <a href="router.html">Model routing</a>
+      <a href="background-work.html">Background work</a>
+      <a href="providers.html">Providers and usage</a>
+      <a href="faq.html">Troubleshooting</a>
+      <a href="changelog.html" aria-current="page">Release notes</a>
+      <a href="technical.html">Technical notes</a>
+    </nav>
+    <main id="main" class="guide-article">
+<h1>Release notes</h1>
+<h2>0.57.0 · November 30, 2026</h2>
+<ul>
+<li>Build your own <strong>lo</strong>, <strong>med</strong>, and <strong>high</strong> model ladders. Edit model and thinking bands, save presets, rename routes, and pick the pool for helpers. The route row explains how a turn was dispatched.</li>
+<li>Codex 6.2 models are available on compatible CLIs. Codex threads receive project instructions when they start, and the same chat surfaces show Claude and Codex tool activity.</li>
+<li>The title bar, settings, command palette, and project browser have fewer repeated controls. Running commands and agent groups show live elapsed time.</li>
+<li>Claude loops can use the agent’s requested wait and slow down when repeated checks return the same result. Re-arming a wake-up replaces the older one for that tab.</li>
+</ul>
+<h2>0.55.0 · November 22, 2026</h2>
+<ul>
+<li>Introduced automatic Claude and Codex routing, smaller Codex helpers, and per-turn model and cost details. Version 0.57.0 replaces the original quick and smart routes with editable presets.</li>
+<li>Pane columns can be resized. Running agents dock below the latest chat activity and settle back into the transcript when they finish. Terminal blocks put status and elapsed time below the output.</li>
+<li>Claude analytics reads the full transcript history incrementally. On Windows, background quiet mode cuts animation and polling when a fullscreen app is in front.</li>
+</ul>
+<h2>0.54.0 · November 11, 2026</h2>
+<ul>
+<li>Crash and reload recovery reopen recorded tabs and pane layout and follow a surviving CLI from its transcript.</li>
+<li>Tabs share capacity for heavy RunBash commands, block duplicate builds in one folder, and can message each other. Agents can wait for a background command’s output or exit result.</li>
+<li>Compaction keeps the original conversation title with a part number. RunBash fixes cover Windows quoting, Unicode input, stuck commands, and background exit codes.</li>
+</ul>
+<h2>0.53 series · November 2026</h2>
+<ul>
+<li>Codex gained native skill discovery, JSON Schema responses, accurate per-request context usage, and more readable terminal and diff rows.</li>
+<li>Accounts without a Claude 5-hour meter display <strong>no limit</strong>. Claude retry and model fallback notices appear inline.</li>
+<li>0.53.1 restored normal Linux WebKit compositing on affected systems.</li>
+</ul>
+<p>See <a href="https://github.com/aofp/yume/releases">GitHub Releases</a> for older versions, release assets, and exact dates. The <a href="https://github.com/aofp/yume/blob/f26b40e3f1b8f4a904ce424a3eaa84ea4bd97f9b/docs/release/changelog.md">previous changelog</a> is archived on GitHub.</p>
+    </main>
+  </div>
+  <footer class="site-footer site-width">
+    <a href="../" class="brand"><img src="../assets/yume.png" width="26" height="26" alt="">yume</a>
+    <nav aria-label="Resources">
+      <a href="https://github.com/aofp/yume/releases">Releases</a>
+      <a href="https://github.com/aofp/yume/issues">Issues</a>
+      <a href="https://discord.gg/RhWVqCUnCc">Discord</a>
+    </nav>
+  </footer>
+</body>
+</html>

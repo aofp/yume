@@ -1,5 +1,7 @@
 # Yume API Reference
 
+> Archived reference for 0.37. See [current technical notes](https://aofp.github.io/yume/docs/technical.html) for the supported desktop workflows.
+
 **Version:** 0.37.0
 **Last Updated:** February 2026
 **Tauri Commands:** ~231

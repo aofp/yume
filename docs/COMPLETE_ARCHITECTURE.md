@@ -1,5 +1,7 @@
 # Yume Complete Architecture Documentation
 
+> Archived reference for 0.37. See [how Yume runs a turn](https://aofp.github.io/yume/docs/technical.html) for the current architecture overview.
+
 **Version:** 0.37.0
 **Last Updated:** February 2026
 **Status:** Production Ready
