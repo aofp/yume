@@ -14,4 +14,4 @@ Yume is a desktop workspace for coding agents. Install the app, connect a suppor
 | Resolve an install, login, or resume issue | [Troubleshooting](faq.md) |
 | See what shipped in recent releases | [Release notes](changelog.md) |
 
-The [screenshot gallery](../../gallery/) shows the v0.57.0 interface with sample projects and conversations. Use the captions to find the matching control in Yume.
+The [screenshot gallery](../../gallery/) shows full-window captures from the December 1 v0.57.0 build, with sample projects and several built-in themes.

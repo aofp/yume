@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Yume is a desktop workspace for Claude Code, Codex, Gemini CLI, and Kiro CLI. Route requests, run parallel sessions, and inspect every turn.">
-  <meta name="theme-color" content="#151119">
+  <meta name="description" content="Yume is a desktop workspace for Claude Code, Codex, Gemini CLI, and Kiro CLI. Split sessions, route requests, and review each turn.">
+  <meta name="theme-color" content="#000000">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Yume · A desktop workspace for coding agents">
-  <meta property="og:description" content="Run the coding CLIs you use in one desktop workspace, with model routing, split panes, and a transcript you can inspect.">
+  <meta property="og:title" content="yume · coding agents, like a dream">
+  <meta property="og:description" content="Run Claude Code, Codex, Gemini CLI, and Kiro CLI in one desktop workspace.">
   <meta property="og:url" content="https://aofp.github.io/yume/">
-  <meta property="og:image" content="https://aofp.github.io/yume/assets/screenshots/workspace.webp">
-  <meta property="og:image:alt" content="Claude Code and Codex sessions in split panes in Yume">
+  <meta property="og:image" content="https://aofp.github.io/yume/assets/screenshots/workspace.webp?v=window-20261201">
+  <meta property="og:image:alt" content="Yume with a Claude Code session and a Codex review in split panes">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://aofp.github.io/yume/assets/screenshots/workspace.webp">
-  <title>Yume · A desktop workspace for coding agents</title>
+  <meta name="twitter:image" content="https://aofp.github.io/yume/assets/screenshots/workspace.webp?v=window-20261201">
+  <title>yume · coding agents, like a dream</title>
   <link rel="canonical" href="https://aofp.github.io/yume/">
   <link rel="icon" href="assets/yume.png">
-  <link rel="stylesheet" href="site.css">
-  <script defer src="site.js"></script>
+  <link rel="stylesheet" href="site.css?v=window-20261201">
+  <script defer src="site.js?v=window-20261201"></script>
   <script defer src="creator-referral.js"></script>
 </head>
 <body>
@@ -30,193 +30,207 @@
         <a href="gallery/">Gallery</a>
         <a href="docs/">Docs</a>
       </nav>
-      <a href="#releases" class="button button-small">Download <span aria-hidden="true">↓</span></a>
+      <a href="#releases" class="header-download">Download <span aria-hidden="true">↓</span></a>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero site-width" aria-labelledby="page-title">
-      <div class="hero-copy">
-        <a class="release-link" href="docs/changelog.html"><span data-release-version>0.57.0</span> <span>What’s new <span aria-hidden="true">↗</span></span></a>
-        <h1 id="page-title">A desktop for <em>coding agents.</em></h1>
-        <p class="hero-description">Run Claude Code, Codex, Gemini CLI, and Kiro CLI in one workspace. Put related sessions side by side, follow the code changes, and keep long jobs running in the background.</p>
+    <section class="opening" aria-labelledby="page-title">
+      <div class="hero-copy site-width">
+        <img class="hero-mark" src="assets/yume.png" width="64" height="64" alt="">
+        <h1 id="page-title">coding agents, <em>like a dream</em></h1>
+        <p>Claude Code, Codex, Gemini CLI, and Kiro CLI in one desktop workspace. Run sessions side by side, inspect changes, and keep builds running.</p>
         <div class="actions">
           <a class="button button-primary" href="#releases">Download Yume <span aria-hidden="true">↓</span></a>
-          <a class="button button-secondary" href="docs/getting-started.html">Get started <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="docs/getting-started.html">Get started <span aria-hidden="true">↗</span></a>
         </div>
-        <p class="platform-line">macOS <span>·</span> Windows <span>·</span> Linux</p>
       </div>
-      <figure class="hero-media">
-        <a href="assets/screenshots/workspace.webp" class="shot-link hero-shot" data-shot>
-          <img src="assets/screenshots/workspace.webp" width="1320" height="680" fetchpriority="high" alt="Yume workspace with an implementation session beside a Codex review in a separate Git worktree">
-        </a>
-        <figcaption><span>Split workspace</span><a href="gallery/">Explore the interface <span aria-hidden="true">↗</span></a></figcaption>
+
+      <div class="site-width" id="workspaces">
+        <figure class="window-figure workspace-figure" data-theme-preview data-demo>
+          <div class="theme-strip" id="themes">
+            <span class="theme-label">Workspace theme</span>
+            <div class="theme-options" role="group" aria-label="Workspace theme">
+              <a href="assets/screenshots/workspace.webp?v=window-20261201" data-theme="cobalt" data-name="Cobalt" style="--swatch: #4f88ff" aria-current="true"><span aria-hidden="true"></span>Cobalt</a>
+              <a href="assets/screenshots/workspace-light.webp?v=window-20261201" data-theme="paper" data-name="Paper" style="--swatch: #e2d0b8"><span aria-hidden="true"></span>Paper</a>
+              <a href="assets/screenshots/workspace-ochre.webp?v=window-20261201" data-theme="ochre" data-name="Ochre" style="--swatch: #ffee44"><span aria-hidden="true"></span>Ochre</a>
+              <a href="assets/screenshots/workspace-grove.webp?v=window-20261201" data-theme="grove" data-name="Grove" style="--swatch: #afff76"><span aria-hidden="true"></span>Grove</a>
+              <a href="assets/screenshots/workspace-yume.webp?v=window-20261201" data-theme="yume" data-name="Yume" style="--swatch: #c4b5ff"><span aria-hidden="true"></span>Yume</a>
+              <a href="assets/screenshots/workspace-synth.webp?v=window-20261201" data-theme="synth" data-name="Synth" style="--swatch: #36d7e6"><span aria-hidden="true"></span>Synth</a>
+            </div>
+          </div>
+          <div class="window-media">
+            <img src="assets/screenshots/workspace.webp?v=window-20261201" width="2880" height="1700" fetchpriority="high" alt="Full Yume window in Cobalt, with Claude Code applying a fix and Codex reviewing in a separate worktree">
+          </div>
+          <figcaption class="window-caption">
+            <span>Split workspace <span class="theme-caption" aria-live="polite" data-active-theme>Cobalt</span></span>
+            <div class="caption-actions">
+              <a class="demo-link" href="assets/demos/resize-panes.gif?v=window-20261201">Watch panes resize <span aria-hidden="true">↗</span></a>
+              <a href="assets/screenshots/workspace.webp?v=window-20261201" data-original>Original <span aria-hidden="true">↗</span></a>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="features" class="site-width workflow-index" aria-labelledby="workflows-title">
+      <div>
+        <h2 id="workflows-title">A workspace for the whole session</h2>
+        <p>Dock a review beside an implementation, resize either pane, and give parallel work a separate Git worktree. Search past conversations by project or text, and recover recorded tabs after a reload.</p>
+        <a class="text-link" href="docs/features.html">Workspaces and chat <span aria-hidden="true">→</span></a>
+      </div>
+      <nav aria-label="On this page">
+        <a href="#orchestration">Model routing <span aria-hidden="true">↘</span></a>
+        <a href="#transcript">Tools, diffs, and terminal output <span aria-hidden="true">↘</span></a>
+        <a href="#agents">Processes and agents <span aria-hidden="true">↘</span></a>
+        <a href="#tech">Context and usage <span aria-hidden="true">↘</span></a>
+      </nav>
+    </section>
+
+    <section class="site-width workflow" id="orchestration" aria-labelledby="orchestration-title">
+      <div class="editorial-head">
+        <h2 id="orchestration-title">Pick the model, or give Yume a route</h2>
+        <div>
+          <p>Choose a model directly or let Yume route a turn with <strong>lo</strong>, <strong>med</strong>, or <strong>high</strong>. The route chip next to <strong>yume</strong> opens the editor for model bands, thinking effort, and helper pools.</p>
+          <a class="text-link" href="docs/router.html">Set up a route <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <figure class="window-figure" data-demo>
+        <div class="window-media">
+          <img src="assets/screenshots/router.webp?v=window-20261201" width="2880" height="1700" loading="lazy" decoding="async" alt="Full Yume window with the router open, showing difficulty bands, model choices, thinking ranges, and helpers">
+        </div>
+        <figcaption class="window-caption">
+          <span>Router builder <span class="theme-caption">Ochre</span></span>
+          <div class="caption-actions">
+            <a class="demo-link" href="assets/demos/edit-route.gif?v=window-20261201">Watch a route edit <span aria-hidden="true">↗</span></a>
+            <a href="assets/screenshots/router.webp?v=window-20261201" data-original>Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
       </figure>
     </section>
 
-    <section class="workflows" id="features" aria-label="Workflows">
-      <nav class="workflow-nav site-width" aria-label="Workflow topics">
-        <a href="#orchestration">Choose a model <span aria-hidden="true">↘</span></a>
-        <a href="#workspaces">Split your workspace <span aria-hidden="true">↘</span></a>
-        <a href="#transcript">Review a turn <span aria-hidden="true">↘</span></a>
-        <a href="#agents">Run work in the background <span aria-hidden="true">↘</span></a>
+    <section class="site-width workflow" id="transcript" aria-labelledby="transcript-title">
+      <div class="editorial-head">
+        <h2 id="transcript-title">Read the work behind the answer</h2>
+        <div>
+          <p>Follow streamed replies and available thinking, then open a tool call to see what it read, ran, or changed. Review the diff in place, or use the Git panel to see staged and unstaged edits.</p>
+          <a class="text-link" href="gallery/#chat">Explore the transcript <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <figure class="window-figure" data-demo>
+        <div class="window-media">
+          <img src="assets/screenshots/inline-diff.webp?v=window-20261201" width="2880" height="1700" loading="lazy" decoding="async" alt="Full Yume window with an expanded code edit inside the conversation">
+        </div>
+        <figcaption class="window-caption">
+          <span>Inline diff <span class="theme-caption">Cobalt</span></span>
+          <div class="caption-actions">
+            <a class="demo-link" href="assets/demos/inspect-diff.gif?v=window-20261201">Watch the diff open <span aria-hidden="true">↗</span></a>
+            <a href="assets/screenshots/inline-diff.webp?v=window-20261201" data-original>Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="site-width workflow" id="agents" aria-labelledby="agents-title">
+      <div class="editorial-head">
+        <h2 id="agents-title">Keep working while a build runs</h2>
+        <div>
+          <p>Send long commands and agents to the background and follow their progress from the session bar. Use <code>/schedule</code> for a check later, <code>/loop</code> for repeated checks, or send a message to an agent in another tab.</p>
+          <a class="text-link" href="docs/background-work.html">Guide to background work <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <figure class="window-figure">
+        <div class="window-media">
+          <img src="assets/screenshots/background-processes.webp?v=window-20261201" width="2880" height="1700" loading="lazy" decoding="async" alt="Full Yume window with the background processes panel showing a running dev server and a completed type check">
+        </div>
+        <figcaption class="window-caption">
+          <span>Background processes <span class="theme-caption">Mint</span></span>
+          <div class="caption-actions">
+            <a href="assets/screenshots/background-processes.webp?v=window-20261201" data-original>Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="site-width workflow" id="tech" aria-labelledby="tech-title">
+      <div class="editorial-head">
+        <h2 id="tech-title">See where your usage goes</h2>
+        <div>
+          <p>Check remaining context and the limits reported by your provider. Analytics tracks recorded usage by model and project. Open a turn’s route row to see what Yume chose and why.</p>
+          <a class="text-link" href="docs/providers.html">Providers and usage <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <figure class="window-figure">
+        <div class="window-media">
+          <img src="assets/screenshots/analytics.webp?v=window-20261201" width="2880" height="1700" loading="lazy" decoding="async" alt="Full Yume window with analytics and usage totals by model, alongside the active session">
+        </div>
+        <figcaption class="window-caption">
+          <span>Usage analytics <span class="theme-caption">Grove</span></span>
+          <div class="caption-actions">
+            <a href="assets/screenshots/analytics.webp?v=window-20261201" data-original>Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="screenshots" class="site-width gallery-entry" aria-labelledby="gallery-title">
+      <div>
+        <h2 id="gallery-title">Look around Yume</h2>
+        <p>Full-window screenshots of projects, model controls, settings, and more, captured with sample projects in Yume’s built-in themes.</p>
+        <a class="text-link" href="gallery/">Browse the interface gallery <span aria-hidden="true">→</span></a>
+      </div>
+      <nav aria-label="Gallery topics">
+        <a href="gallery/#workspaces">Projects &amp; sessions <span aria-hidden="true">↗</span></a>
+        <a href="gallery/#providers">Models &amp; providers <span aria-hidden="true">↗</span></a>
+        <a href="gallery/#background">Background work <span aria-hidden="true">↗</span></a>
+        <a href="gallery/#preferences">Settings &amp; appearance <span aria-hidden="true">↗</span></a>
       </nav>
-
-      <div class="site-width feature-list">
-        <section id="orchestration" class="feature">
-          <div class="feature-copy">
-            <h2>Choose how each request is routed.</h2>
-            <p>Select <strong>lo</strong>, <strong>med</strong>, or <strong>high</strong>. Yume weighs request difficulty and available Claude and Codex usage, then picks a model and thinking level from your route.</p>
-            <p>Edit the model bands and helper pool, or pin a model yourself. Open the route row under a prompt to see the choice and its reason.</p>
-            <a class="text-link" href="docs/router.html">Configure a route <span aria-hidden="true">→</span></a>
-          </div>
-          <figure class="feature-shot" data-demo>
-            <a href="assets/screenshots/router.webp" class="shot-link" data-shot>
-              <img src="assets/screenshots/router.webp" loading="lazy" decoding="async" alt="Router builder showing the three editable routes, their model and thinking bands, and helper pools">
-            </a>
-            <figcaption><span>Router builder</span><a class="demo-link" href="assets/demos/edit-route.gif">Play route demo <span aria-hidden="true">↗</span></a></figcaption>
-          </figure>
-        </section>
-
-        <section id="workspaces" class="feature">
-          <div class="feature-copy">
-            <h2>Keep two threads of work in view.</h2>
-            <p>Dock tabs beside or below each other and drag the divider to make room. Open a parallel session in its own Git worktree when a review or experiment needs a separate checkout.</p>
-            <p>Search past conversations by project or text. If the app reloads after a crash, Yume can reopen the recorded panes and follow a CLI that’s still running.</p>
-            <a class="text-link" href="docs/features.html">Set up a workspace <span aria-hidden="true">→</span></a>
-          </div>
-          <figure class="feature-shot" data-demo>
-            <a href="assets/screenshots/workspace.webp" class="shot-link" data-shot>
-              <img src="assets/screenshots/workspace.webp" width="1320" height="680" loading="lazy" decoding="async" alt="Claude and Codex sessions in two columns with a draggable divider">
-            </a>
-            <figcaption><span>Resizable panes</span><a class="demo-link" href="assets/demos/resize-panes.gif">Play resize demo <span aria-hidden="true">↗</span></a></figcaption>
-          </figure>
-        </section>
-
-        <section id="transcript" class="feature">
-          <div class="feature-copy">
-            <h2>See what changed as it happens.</h2>
-            <p>Read streamed answers and available thinking. Open a grouped lookup to see its calls, a file edit to read the diff, or a terminal block to check output and elapsed time.</p>
-            <p>Use the Git panel to review staged and unstaged changes. When an agent needs a decision, answer it in the chat.</p>
-            <a class="text-link" href="gallery/#chat">See chat, diffs, and review <span aria-hidden="true">→</span></a>
-          </div>
-          <figure class="feature-shot" data-demo>
-            <a href="assets/screenshots/chat.webp" class="shot-link" data-shot>
-              <img src="assets/screenshots/chat.webp" loading="lazy" decoding="async" alt="Claude conversation with a route row and a file edit in the transcript">
-            </a>
-            <figcaption><span>Expandable inline diffs</span><a class="demo-link" href="assets/demos/inspect-diff.gif">Play diff demo <span aria-hidden="true">↗</span></a></figcaption>
-          </figure>
-        </section>
-
-        <section id="agents" class="feature">
-          <div class="feature-copy">
-            <h2>Let builds run while you move on.</h2>
-            <p>Send a long command to the background and see when it finishes. Agents can wait for a result, coordinate with another tab, and share slots for heavy RunBash jobs.</p>
-            <p>Use <code>/schedule</code> for a check later or <code>/loop</code> for repeated work. Loops slow down when repeated checks return the same result.</p>
-            <a class="text-link" href="docs/background-work.html">Run work in the background <span aria-hidden="true">→</span></a>
-          </div>
-          <figure class="feature-shot">
-            <a href="assets/screenshots/background-processes.webp" class="shot-link" data-shot>
-              <img src="assets/screenshots/background-processes.webp" loading="lazy" decoding="async" alt="Background processes popover showing commands, elapsed time, and a stop control">
-            </a>
-            <figcaption><span>Background processes</span><a href="gallery/#background">More background views <span aria-hidden="true">↗</span></a></figcaption>
-          </figure>
-        </section>
-
-        <section id="tech" class="feature">
-          <div class="feature-copy">
-            <h2>Know what the session used.</h2>
-            <p>The context bar helps you decide when to compact or start fresh. See the account limits your CLI reports and open Analytics for usage by model, project, and time.</p>
-            <p>Yume’s Claude guards can defer new turns near a reported 5-hour limit or move a Fable turn to Opus near its weekly limit. Your provider account handles usage and billing.</p>
-            <a class="text-link" href="docs/providers.html">Understand usage and limits <span aria-hidden="true">→</span></a>
-          </div>
-          <figure class="feature-shot">
-            <a href="assets/screenshots/analytics.webp" class="shot-link" data-shot>
-              <img src="assets/screenshots/analytics.webp" loading="lazy" decoding="async" alt="Yume Analytics showing usage over time and a per-model cost estimate">
-            </a>
-            <figcaption><span>Usage analytics</span><a href="gallery/#usage">More usage views <span aria-hidden="true">↗</span></a></figcaption>
-          </figure>
-        </section>
-      </div>
     </section>
 
-    <section id="screenshots" class="gallery-promo site-width">
-      <div class="section-lead" id="themes">
-        <h2>Find the control you’re looking for.</h2>
-        <p>Browse current views of the model picker, session browser, settings, and more. Captures use sample projects.</p>
-        <a class="button button-secondary" href="gallery/">Open the full gallery <span aria-hidden="true">→</span></a>
-      </div>
-      <div class="gallery-preview">
-        <a href="gallery/#workspaces"><img src="assets/screenshots/projects.webp" loading="lazy" decoding="async" alt=""><span>Projects &amp; sessions <span aria-hidden="true">↗</span></span></a>
-        <a href="gallery/#providers"><img src="assets/screenshots/model-tools.webp" loading="lazy" decoding="async" alt=""><span>Model &amp; tools <span aria-hidden="true">↗</span></span></a>
-        <a href="gallery/#preferences"><img src="assets/screenshots/appearance.webp" loading="lazy" decoding="async" alt=""><span>Appearance <span aria-hidden="true">↗</span></span></a>
-      </div>
-    </section>
-
-    <section id="releases" class="download-section">
-      <div class="site-width">
-        <div class="section-lead">
-          <h2>Download Yume.</h2>
-          <p><span data-release-version>0.57.0</span> for macOS, Windows, and Linux. Install and sign in to a supported CLI to run your first project.</p>
+    <section id="releases" class="site-width download-section" aria-labelledby="download-title">
+      <div class="editorial-head">
+        <h2 id="download-title">Download Yume</h2>
+        <div>
+          <p>Version <span data-release-version>0.57.0</span> for macOS, Windows, and Linux. Install and sign in to a supported CLI to run your first project.</p>
+          <a class="text-link" href="docs/getting-started.html">Installation guide <span aria-hidden="true">→</span></a>
         </div>
-        <div class="platform-grid">
-          <section class="platform-card">
-            <h3>macOS</h3>
-            <p>Package installer</p>
-            <a class="button button-download" data-download="mac_arm" href="https://github.com/aofp/yume/releases/latest">Apple silicon <span aria-hidden="true">↓</span></a>
-            <a class="button button-download" data-download="mac" href="https://github.com/aofp/yume/releases/latest">Intel <span aria-hidden="true">↓</span></a>
-          </section>
-          <section class="platform-card">
-            <h3>Windows</h3>
-            <p>Setup executable</p>
-            <a class="button button-download" data-download="windows" href="https://github.com/aofp/yume/releases/latest">x64 <span aria-hidden="true">↓</span></a>
-            <a class="button button-download" data-download="windows_arm" href="https://github.com/aofp/yume/releases/latest">ARM64 <span aria-hidden="true">↓</span></a>
-          </section>
-          <section class="platform-card">
-            <h3>Linux</h3>
-            <p>Distribution packages</p>
-            <div class="linux-downloads">
-              <a class="button button-download" data-download="linux_deb" href="https://github.com/aofp/yume/releases/latest">DEB x64 <span aria-hidden="true">↓</span></a>
-              <a class="button button-download" data-download="linux_deb_arm" href="https://github.com/aofp/yume/releases/latest">DEB ARM64 <span aria-hidden="true">↓</span></a>
-              <a class="button button-download" data-download="linux_rpm" href="https://github.com/aofp/yume/releases/latest">RPM x64 <span aria-hidden="true">↓</span></a>
-              <a class="button button-download" data-download="linux_rpm_arm" href="https://github.com/aofp/yume/releases/latest">RPM ARM64 <span aria-hidden="true">↓</span></a>
-            </div>
-          </section>
-        </div>
-        <p class="download-meta"><a href="docs/getting-started.html">Installation guide</a><a href="https://github.com/aofp/yume/releases">All releases on GitHub</a></p>
-        <details class="checksums" hidden>
-          <summary>SHA-256 checksums</summary>
-          <dl id="checksums-list"></dl>
-        </details>
       </div>
+      <dl class="platform-list">
+        <div>
+          <dt>macOS <small>Package installer</small></dt>
+          <dd><a data-download="mac_arm" href="https://github.com/aofp/yume/releases/latest">Apple silicon <span aria-hidden="true">↓</span></a><a data-download="mac" href="https://github.com/aofp/yume/releases/latest">Intel <span aria-hidden="true">↓</span></a></dd>
+        </div>
+        <div>
+          <dt>Windows <small>Setup executable</small></dt>
+          <dd><a data-download="windows" href="https://github.com/aofp/yume/releases/latest">x64 <span aria-hidden="true">↓</span></a><a data-download="windows_arm" href="https://github.com/aofp/yume/releases/latest">ARM64 <span aria-hidden="true">↓</span></a></dd>
+        </div>
+        <div>
+          <dt>Linux <small>Debian and RPM packages</small></dt>
+          <dd><a data-download="linux_deb" href="https://github.com/aofp/yume/releases/latest">DEB x64 <span aria-hidden="true">↓</span></a><a data-download="linux_deb_arm" href="https://github.com/aofp/yume/releases/latest">DEB ARM64 <span aria-hidden="true">↓</span></a><a data-download="linux_rpm" href="https://github.com/aofp/yume/releases/latest">RPM x64 <span aria-hidden="true">↓</span></a><a data-download="linux_rpm_arm" href="https://github.com/aofp/yume/releases/latest">RPM ARM64 <span aria-hidden="true">↓</span></a></dd>
+        </div>
+      </dl>
+      <div class="download-meta">
+        <a href="#pricing">Free and Pro <span aria-hidden="true">↓</span></a>
+        <a href="docs/changelog.html">Release notes <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/aofp/yume/releases">Previous releases <span aria-hidden="true">↗</span></a>
+      </div>
+      <details class="checksums" hidden>
+        <summary>SHA-256 checksums</summary>
+        <dl id="checksums-list"></dl>
+      </details>
     </section>
 
-    <section id="pricing" class="pricing site-width">
-      <div class="section-lead">
-        <h2>Start free. Add room when you need it.</h2>
-        <p>A Yume license expands the desktop workspace. Use your own provider account for model access.</p>
+    <section id="pricing" class="site-width pricing" aria-labelledby="pricing-title">
+      <div class="editorial-head">
+        <h2 id="pricing-title">Free and Pro</h2>
+        <div><p>Start with two tabs and two panes. Upgrade for more workspace capacity. Your provider account supplies model access.</p></div>
       </div>
-      <div class="pricing-grid">
-        <article class="plan-card">
-          <h3>Demo</h3>
-          <p class="price">Free</p>
-          <p>Two tabs, two panes, and one window.</p>
-          <a href="#releases" class="button button-secondary">Get Yume</a>
-        </article>
-        <article class="plan-card">
-          <h3>Pro monthly</h3>
-          <p class="price">$4 <small>/ month</small></p>
-          <p>More tabs, panes, and windows while subscribed.</p>
-          <a href="https://yuru.be/yume/pro/?tier=monthly" class="button button-secondary">Subscribe</a>
-        </article>
-        <article class="plan-card plan-lifetime">
-          <h3>Pro lifetime</h3>
-          <p class="price">$49 <small>once</small></p>
-          <p>Pro workspace capacity with a one-time purchase.</p>
-          <a href="https://yuru.be/yume/pro/?tier=lifetime" class="button button-primary">Buy lifetime</a>
-        </article>
-      </div>
-      <a class="text-link" href="https://github.com/aofp/yume/blob/main/LICENSE">Read the license terms <span aria-hidden="true">↗</span></a>
+      <ul class="plan-list">
+        <li><h3>Demo</h3><p>Free</p><p>Two tabs, two panes, one window</p><a href="#releases">Get Yume <span aria-hidden="true">↓</span></a></li>
+        <li><h3>Pro monthly</h3><p>$4 <small>/ month</small></p><p>More tabs, panes, and windows</p><a href="https://yuru.be/yume/pro/?tier=monthly">Subscribe <span aria-hidden="true">↗</span></a></li>
+        <li><h3>Pro lifetime</h3><p>$49 <small>once</small></p><p>Pro workspace capacity for life</p><a href="https://yuru.be/yume/pro/?tier=lifetime">Buy lifetime <span aria-hidden="true">↗</span></a></li>
+      </ul>
+      <a class="text-link" href="https://github.com/aofp/yume/blob/main/LICENSE">License terms <span aria-hidden="true">↗</span></a>
     </section>
   </main>
 

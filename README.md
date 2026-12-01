@@ -1,36 +1,36 @@
 # Yume
 
-A desktop workspace for **Claude Code, Codex, Gemini CLI, and Kiro CLI**. Open related sessions side by side, follow the agent’s tools and edits, and send long work to the background while you continue.
+Run **Claude Code, Codex, Gemini CLI, and Kiro CLI** in one desktop workspace. Put related sessions side by side, inspect the agent’s tools and edits, and keep builds running as you move to another task.
 
-[Download](https://aofp.github.io/yume/#releases) · [Get started](https://aofp.github.io/yume/docs/getting-started.html) · [Screenshot gallery](https://aofp.github.io/yume/gallery/) · [Release notes](https://aofp.github.io/yume/docs/changelog.html)
+[Download](https://aofp.github.io/yume/#releases) · [Get started](https://aofp.github.io/yume/docs/getting-started.html) · [Interface gallery](https://aofp.github.io/yume/gallery/) · [Release notes](https://aofp.github.io/yume/docs/changelog.html)
 
-![Yume with a Claude session and a Codex review open side by side](assets/screenshots/workspace.webp)
+![Full Yume window in Cobalt with Claude Code and Codex sessions in separate worktrees](assets/screenshots/workspace.webp?v=window-20261201)
 
 ## Work in Yume
 
-| Workflow | What you can do |
-| --- | --- |
-| Set up model routing | Pick **lo**, **med**, or **high** and edit each ladder’s models, thinking, and helpers. Open the route row to see why Yume chose a model, or pin a model yourself. |
-| Run sessions side by side | Dock tabs, resize panes, and open a separate Git worktree for parallel edits. Browse and search earlier conversations. Yume can reopen recorded tabs after a crash. |
-| Review what happened | Follow live answers and available thinking. Expand grouped tool calls, diffs, and terminal output. Inspect a running agent or read its report after it finishes. |
-| Keep long work moving | Run builds in the background, share heavy-work slots across tabs, message other sessions, and schedule or repeat checks with `/schedule` and `/loop`. |
-| Track context and usage | See the current context window, available account meters, and per-turn model and cost details. Explore recorded usage in Analytics. |
+- **Arrange sessions.** Dock tabs beside or below each other and drag the divider to resize. Use a separate Git worktree for parallel changes. Search saved conversations, or recover recorded tabs after a restart.
+- **Pick a model or a route.** Select a model and thinking effort yourself, or let a **lo**, **med**, or **high** route choose per turn. Edit model bands, effort ranges, and helpers in the router. Expand a route row in chat to see what Yume chose.
+- **Inspect a turn.** Read streamed replies, available thinking, grouped tool calls, inline diffs, and terminal output. Review changes in the Git panel, or answer an agent’s question in chat.
+- **Run work in the background.** Follow long commands and agents, coordinate between tabs, and set checks with `/schedule` and `/loop`.
+- **Check context and usage.** See remaining context and reported provider limits. Open Analytics for recorded usage by model and project.
+
+[Compare six workspace themes and play the pane resize, route edit, and inline diff demos](https://aofp.github.io/yume/#workspaces).
 
 <details>
 <summary>Watch a pane resize and a router edit</summary>
 
-![Dragging the split-pane divider in Yume](assets/demos/resize-panes.gif)
+![Dragging the split-pane divider in Yume](assets/demos/resize-panes.gif?v=window-20261201)
 
-![Adjusting a thinking band in the router builder](assets/demos/edit-route.gif)
+![Adjusting a model band in the router builder](assets/demos/edit-route.gif?v=window-20261201)
 
 </details>
 
 ## Install
 
-1. Download the package for **macOS**, **Windows**, or **Linux**. Installers are available for x64 and ARM64. [Downloads](https://aofp.github.io/yume/#releases)
-2. Install and sign in to a supported provider CLI. Yume detects it in **Settings → Providers**. [CLI setup](https://aofp.github.io/yume/docs/getting-started.html)
-3. Open a project and choose a model or a Yume route in **Model & tools**.
+1. [Download Yume](https://aofp.github.io/yume/#releases) for **macOS**, **Windows**, or **Linux**. Installers are available for x64 and ARM64.
+2. [Install and sign in to a supported provider CLI](https://aofp.github.io/yume/docs/getting-started.html). Check its detected path in **Settings → Providers**.
+3. Open a project. Choose a model or a Yume route in **Model & tools** and send your first turn.
 
-The free demo includes two tabs, two panes, and one window. Pro is **$4/month** or **$49 lifetime** and increases workspace capacity. Use your own provider account for model access. [Plans](https://aofp.github.io/yume/#pricing)
+The free demo includes two tabs, two panes, and one window. Pro increases workspace capacity and costs **$4/month** or **$49 lifetime**. Your provider account supplies model access. [View plans](https://aofp.github.io/yume/#pricing).
 
 [Report an issue](https://github.com/aofp/yume/issues) · [Discord](https://discord.gg/RhWVqCUnCc) · [License](LICENSE)

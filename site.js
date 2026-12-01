@@ -1,109 +1,93 @@
 'use strict';
 
-function setUpLightbox() {
-  if (!document.querySelector('[data-shot]') || !window.HTMLDialogElement?.prototype.showModal) return;
-  const box = document.createElement('dialog');
-  box.className = 'lightbox';
-  box.setAttribute('aria-labelledby', 'lightbox-caption');
-  box.innerHTML = `
-    <div class="lightbox-head">
-      <p id="lightbox-caption"></p>
-      <div class="lightbox-actions">
-        <a class="button button-small button-secondary" target="_blank" rel="noopener">Full size ↗</a>
-        <form method="dialog"><button class="button button-small" autofocus>Close</button></form>
-      </div>
-    </div>
-    <img alt="">
-  `;
-  document.body.append(box);
-
-  const image = box.querySelector('img');
-  const caption = box.querySelector('p');
-  const fullSize = box.querySelector('a');
-  let trigger;
-
-  document.addEventListener('click', event => {
-    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
-    const link = event.target instanceof Element && event.target.closest('a[data-shot]');
-    if (!link) return;
-    const description = link.querySelector('img')?.alt || '';
-    caption.textContent = description;
-    image.alt = description;
-    image.src = link.href;
-    fullSize.href = link.href;
-    trigger = link;
-    box.showModal();
-    event.preventDefault();
-  });
-  box.addEventListener('click', event => {
-    if (event.target === box) {
-      const rect = box.getBoundingClientRect();
-      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) box.close();
-    }
-  });
-  box.addEventListener('close', () => trigger?.focus({ preventScroll: true }));
+function makeButton(link) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.append(...link.childNodes);
+  link.replaceWith(button);
+  return button;
 }
 
-function setUpDemos() {
-  for (const figure of document.querySelectorAll('[data-demo]')) {
-    const media = figure.querySelector('img');
-    const link = figure.querySelector('.demo-link');
-    const still = media.getAttribute('src');
-    const playLabel = link.textContent.trim().replace(/\s*↗$/, '');
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.className = 'demo-toggle';
-    const setPlaying = playing => {
-      button.setAttribute('aria-pressed', String(playing));
-      button.textContent = playing ? 'Stop demo' : playLabel;
-      media.src = playing ? link.href : still;
-    };
-    button.setAttribute('aria-pressed', 'false');
-    button.textContent = playLabel;
-    button.addEventListener('click', () => setPlaying(button.getAttribute('aria-pressed') === 'false'));
-    media.addEventListener('error', () => {
-      if (button.getAttribute('aria-pressed') === 'true') setPlaying(false);
-      button.replaceWith(link);
-    });
-    link.replaceWith(button);
+function setUpWindowPreviews() {
+  for (const figure of document.querySelectorAll('[data-theme-preview], [data-demo]')) {
+    const image = figure.querySelector('img');
+    const original = figure.querySelector('[data-original]');
+    const themeLabel = figure.querySelector('[data-active-theme]');
+    const demoLink = figure.querySelector('.demo-link');
+    const themes = [];
+    let still = image.src;
+    let stillAlt = image.alt;
+    let active = themeLabel?.textContent;
+    let currentTheme = null;
+    let playing = false;
+    let toggle;
+
+    function display() {
+      image.src = playing ? demoLink.href : still;
+      image.alt = playing ? toggle.getAttribute('aria-label') : stillAlt;
+      if (original && original.href !== still) original.href = still;
+      if (themeLabel) themeLabel.textContent = playing ? themes[0].name : active;
+      if (toggle) {
+        toggle.textContent = playing ? 'Stop demo' : toggle.getAttribute('aria-label');
+        toggle.setAttribute('aria-pressed', String(playing));
+      }
+      for (const theme of themes) {
+        const selected = playing ? theme === themes[0] : theme === currentTheme;
+        theme.button.setAttribute('aria-pressed', String(selected));
+      }
+    }
+
+    for (const link of figure.querySelectorAll('[data-theme]')) {
+      const name = link.dataset.name;
+      const theme = { button: makeButton(link), href: link.href, name };
+      theme.button.style.setProperty('--swatch', link.style.getPropertyValue('--swatch'));
+      theme.button.setAttribute('aria-pressed', String(name === active));
+      if (name === active) currentTheme = theme;
+      theme.button.addEventListener('click', () => {
+        playing = false;
+        currentTheme = theme;
+        active = name;
+        still = theme.href;
+        stillAlt = `Full Yume window in ${name}, with Claude Code applying a fix and Codex reviewing in a separate worktree`;
+        display();
+      });
+      themes.push(theme);
+    }
+
+    if (demoLink) {
+      const label = demoLink.textContent.trim().replace(/\s*↗$/, '');
+      toggle = makeButton(demoLink);
+      toggle.className = 'demo-toggle';
+      toggle.textContent = label;
+      toggle.setAttribute('aria-label', label);
+      toggle.setAttribute('aria-pressed', 'false');
+      toggle.addEventListener('click', () => {
+        playing = !playing;
+        display();
+      });
+      image.addEventListener('error', () => {
+        if (playing) {
+          playing = false;
+          display();
+        }
+      });
+    }
   }
 }
 
-function setUpGallery() {
-  const filters = document.querySelector('[data-gallery-filters]');
-  if (!filters) return;
-
-  const groups = [...document.querySelectorAll('[data-gallery-group]')];
-  const count = document.querySelector('[data-gallery-count]');
-  const ids = new Set(groups.map(group => group.id));
-  const buttons = new Map();
+function markGallerySection() {
+  const links = [...document.querySelectorAll('[data-gallery-jumps] a')];
+  if (!links.length) return;
   const update = () => {
-    const hash = location.hash.slice(1);
-    const selected = ids.has(hash) ? hash : 'all';
-    let visible = 0;
-    for (const group of groups) {
-      group.hidden = selected !== 'all' && group.id !== selected;
-      if (!group.hidden) visible += group.querySelectorAll('.gallery-card').length;
+    const target = document.getElementById(location.hash.slice(1));
+    const section = target?.closest('.gallery-section');
+    for (const link of links) {
+      if (section?.id === link.hash.slice(1)) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
     }
-    for (const [id, button] of buttons) button.setAttribute('aria-pressed', String(id === selected));
-    count.textContent = `${visible} ${visible === 1 ? 'view' : 'views'}`;
   };
-
-  for (const link of filters.querySelectorAll('a')) {
-    const id = link.hash.slice(1);
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.textContent = link.textContent;
-    button.addEventListener('click', () => {
-      if (location.hash !== link.hash) history.pushState(null, '', link.hash);
-      update();
-    });
-    buttons.set(id, button);
-    link.replaceWith(button);
-  }
-  window.addEventListener('hashchange', update);
-  window.addEventListener('popstate', update);
   update();
+  window.addEventListener('hashchange', update);
 }
 
 async function loadDownloads() {
@@ -165,7 +149,6 @@ function followLegacyGuideLink() {
 }
 
 followLegacyGuideLink();
-setUpLightbox();
-setUpDemos();
-setUpGallery();
+setUpWindowPreviews();
+markGallerySection();
 loadDownloads();

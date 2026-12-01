@@ -31,3 +31,5 @@ In Yume, open **Settings → Providers**. Enable your provider and check its det
 Use **Ctrl+P** (**Cmd+P** on macOS) to find a command without remembering a shortcut. **F1** opens the shortcut reference.
 
 The free demo includes two tabs, two panes, and one window. A Yume license increases workspace capacity. Your provider account supplies model access and handles its own usage or billing.
+
+[See the workspace and model controls in the interface gallery](../../gallery/).

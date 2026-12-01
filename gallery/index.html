@@ -3,11 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore Yume’s desktop workspace, route builder, transcripts, background controls, and settings.">
+  <meta name="description" content="Full-window screenshots of Yume’s workspace, model router, transcripts, background controls, and settings.">
+  <meta name="theme-color" content="#000000">
   <title>Interface gallery · Yume</title>
+  <link rel="canonical" href="https://aofp.github.io/yume/gallery/">
   <link rel="icon" href="../assets/yume.png">
-  <link rel="stylesheet" href="../site.css">
-  <script defer src="../site.js"></script>
+  <link rel="stylesheet" href="../site.css?v=window-20261201">
+  <script defer src="../site.js?v=window-20261201"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -19,481 +21,850 @@
         <a href="./" aria-current="page">Gallery</a>
         <a href="../docs/">Docs</a>
       </nav>
-      <a href="../#releases" class="button button-small">Download <span aria-hidden="true">↓</span></a>
+      <a href="../#releases" class="header-download">Download <span aria-hidden="true">↓</span></a>
     </div>
   </header>
 
-  <main class="site-width" id="main">
-    <div class="gallery-heading" id="all">
+  <main id="main">
+    <div class="site-width gallery-heading" id="all">
       <h1>Interface gallery</h1>
-      <p><span data-gallery-count aria-live="polite">46 views</span> from Yume 0.57.0 with sample projects and conversations. Open a view to see it at full size.</p>
+      <p>Explore 46 full-window views from the December 1 Yume 0.57.0 build. The captures use sample projects and built-in themes.</p>
     </div>
-    <nav class="gallery-filters" aria-label="Screenshot categories" data-gallery-filters>
-      <a href="#all">All views</a>
-      <a href="#workspaces">Workspaces</a>
-      <a href="#chat">Chat</a>
-      <a href="#providers">Models</a>
-      <a href="#background">Background</a>
-      <a href="#usage">Usage</a>
-      <a href="#preferences">Settings</a>
+    <nav class="gallery-jumps" aria-label="Interface areas" data-gallery-jumps>
+      <div class="site-width">
+        <a href="#workspaces">Workspaces</a>
+        <a href="#chat">Chat</a>
+        <a href="#providers">Models</a>
+        <a href="#background">Background</a>
+        <a href="#usage">Usage</a>
+        <a href="#preferences">Settings</a>
+      </div>
     </nav>
 
-    <section class="gallery-section" id="workspaces" data-gallery-group>
-      <h2>Workspaces</h2>
-      <div class="gallery-grid">
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/workspace.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/workspace.webp" loading="lazy" decoding="async" alt="Split workspace in Yume. Claude implements a change beside a Codex review in another worktree.">
-          </a>
-          <figcaption>
+    <section class="site-width gallery-section" id="workspaces" aria-labelledby="workspaces-heading">
+      <h2 id="workspaces-heading">Workspaces and projects</h2>
+      <nav class="view-jumps" aria-label="Workspaces and projects views">
+        <a href="#view-workspace">Split workspace</a>
+        <a href="#view-workspace-light">A light workspace</a>
+        <a href="#view-welcome">Welcome screen</a>
+        <a href="#view-projects">Project browser</a>
+        <a href="#view-project-sessions">Project conversations</a>
+        <a href="#view-session-search">Session search</a>
+        <a href="#view-recent-projects">Recent projects</a>
+        <a href="#view-recent-conversations">Resume a conversation</a>
+        <a href="#view-files">Files panel</a>
+        <a href="#view-git">Git panel</a>
+        <a href="#view-file-preview">File preview</a>
+        <a href="#view-remote-ssh">Remote SSH</a>
+      </nav>
+
+      <figure class="window-figure gallery-view" id="view-workspace">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Split workspace</h3>
-            <p>Claude implements a change beside a Codex review in another worktree.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/workspace-light.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/workspace-light.webp" loading="lazy" decoding="async" alt="Paper theme in Yume. The same two-pane workspace with Yume’s light Paper theme.">
-          </a>
-          <figcaption>
-            <h3>Paper theme</h3>
-            <p>The same two-pane workspace with Yume’s light Paper theme.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/welcome.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/welcome.webp" loading="lazy" decoding="async" alt="Welcome screen in Yume. Start a new project or reopen a recent workspace.">
-          </a>
-          <figcaption>
+            <p>Claude Code applies a fix while Codex reviews it in a separate Git worktree.</p>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Cobalt</span>
+            <a href="../assets/screenshots/workspace.webp?v=window-20261201" aria-label="Open the original screenshot of split workspace">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/workspace.webp?v=window-20261201" alt="Full Yume window with two side-by-side conversations and the Claude and Codex composers" width="2880" height="1700" fetchpriority="high">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-workspace-light">
+        <figcaption class="gallery-caption">
+          <div>
+            <h3>A light workspace</h3>
+            <p>The same two sessions and controls in the Paper theme.</p>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Paper</span>
+            <a href="../assets/screenshots/workspace-light.webp?v=window-20261201" aria-label="Open the original screenshot of a light workspace">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/workspace-light.webp?v=window-20261201" alt="Full split Yume workspace in the light Paper theme" width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-welcome">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Welcome screen</h3>
             <p>Start a new project or reopen a recent workspace.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/projects.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/projects.webp" loading="lazy" decoding="async" alt="Project browser in Yume. Browse projects with their paths and session counts.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Void</span>
+            <a href="../assets/screenshots/welcome.webp?v=window-20261201" aria-label="Open the original screenshot of welcome screen">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/welcome.webp?v=window-20261201" alt="Welcome screen in Yume. Start a new project or reopen a recent workspace." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-projects">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Project browser</h3>
             <p>Browse projects with their paths and session counts.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/project-sessions.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/project-sessions.webp" loading="lazy" decoding="async" alt="Project conversations in Yume. Open a saved conversation from its project.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Cloud</span>
+            <a href="../assets/screenshots/projects.webp?v=window-20261201" aria-label="Open the original screenshot of project browser">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/projects.webp?v=window-20261201" alt="Project browser in Yume. Browse projects with their paths and session counts." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-project-sessions">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Project conversations</h3>
             <p>Open a saved conversation from its project.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/session-search.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/session-search.webp" loading="lazy" decoding="async" alt="Search field and a matching conversation in the project browser">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Grove</span>
+            <a href="../assets/screenshots/project-sessions.webp?v=window-20261201" aria-label="Open the original screenshot of project conversations">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/project-sessions.webp?v=window-20261201" alt="Project conversations in Yume. Open a saved conversation from its project." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-session-search">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Session search</h3>
             <p>Search saved conversations in a project by title or matching text.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/recent-projects.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/recent-projects.webp" loading="lazy" decoding="async" alt="Recent projects in Yume. Jump to a recent project or a favorite from the keyboard.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Paper</span>
+            <a href="../assets/screenshots/session-search.webp?v=window-20261201" aria-label="Open the original screenshot of session search">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/session-search.webp?v=window-20261201" alt="Search field and a matching conversation in the project browser" width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-recent-projects">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Recent projects</h3>
             <p>Jump to a recent project or a favorite from the keyboard.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/recent-conversations.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/recent-conversations.webp" loading="lazy" decoding="async" alt="Resume a conversation in Yume. Pick a recent Claude or Codex conversation.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Arctic</span>
+            <a href="../assets/screenshots/recent-projects.webp?v=window-20261201" aria-label="Open the original screenshot of recent projects">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/recent-projects.webp?v=window-20261201" alt="Recent projects in Yume. Jump to a recent project or a favorite from the keyboard." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-recent-conversations">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Resume a conversation</h3>
             <p>Pick a recent Claude or Codex conversation.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/files.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/files.webp" loading="lazy" decoding="async" alt="Files panel in Yume. Browse the project tree from a session.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Cobalt</span>
+            <a href="../assets/screenshots/recent-conversations.webp?v=window-20261201" aria-label="Open the original screenshot of resume a conversation">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/recent-conversations.webp?v=window-20261201" alt="Resume a conversation in Yume. Pick a recent Claude or Codex conversation." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-files">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Files panel</h3>
             <p>Browse the project tree from a session.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/git.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/git.webp" loading="lazy" decoding="async" alt="Git panel in Yume. Inspect Git changes, switch branches, or commit from the panel.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Luna</span>
+            <a href="../assets/screenshots/files.webp?v=window-20261201" aria-label="Open the original screenshot of files panel">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/files.webp?v=window-20261201" alt="Files panel in Yume. Browse the project tree from a session." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-git">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Git panel</h3>
             <p>Inspect Git changes, switch branches, or commit from the panel.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/file-preview.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/file-preview.webp" loading="lazy" decoding="async" alt="File preview in Yume. Read a syntax-highlighted source file without leaving the app.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Ochre</span>
+            <a href="../assets/screenshots/git.webp?v=window-20261201" aria-label="Open the original screenshot of git panel">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/git.webp?v=window-20261201" alt="Git panel in Yume. Inspect Git changes, switch branches, or commit from the panel." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-file-preview">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>File preview</h3>
             <p>Read a syntax-highlighted source file without leaving the app.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/remote-ssh.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/remote-ssh.webp" loading="lazy" decoding="async" alt="Remote SSH setup with host, user, port, and project path fields">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Cloud</span>
+            <a href="../assets/screenshots/file-preview.webp?v=window-20261201" aria-label="Open the original screenshot of file preview">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/file-preview.webp?v=window-20261201" alt="File preview in Yume. Read a syntax-highlighted source file without leaving the app." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-remote-ssh">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Remote SSH</h3>
             <p>Set up a connection to a Claude Code project on another machine.</p>
-          </figcaption>
-        </figure>
-      </div>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Slate</span>
+            <a href="../assets/screenshots/remote-ssh.webp?v=window-20261201" aria-label="Open the original screenshot of remote ssh">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/remote-ssh.webp?v=window-20261201" alt="Remote SSH setup with host, user, port, and project path fields" width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
     </section>
 
-    <section class="gallery-section" id="chat" data-gallery-group>
-      <h2>Chat and review</h2>
-      <div class="gallery-grid">
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/chat.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/chat.webp" loading="lazy" decoding="async" alt="Claude transcript in Yume. Read a routed turn with thinking, grouped lookups, and an edit.">
-          </a>
-          <figcaption>
+    <section class="site-width gallery-section" id="chat" aria-labelledby="chat-heading">
+      <h2 id="chat-heading">Chat and review</h2>
+      <nav class="view-jumps" aria-label="Chat and review views">
+        <a href="#view-chat">Claude transcript</a>
+        <a href="#view-codex-chat">Codex transcript</a>
+        <a href="#view-inline-diff">Inline diffs</a>
+        <a href="#view-terminal">Terminal output</a>
+        <a href="#view-streaming">Live turn</a>
+        <a href="#view-question">Inline questions</a>
+        <a href="#view-rollback">Rollback options</a>
+        <a href="#view-compaction">Context compaction</a>
+      </nav>
+
+      <figure class="window-figure gallery-view" id="view-chat">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Claude transcript</h3>
             <p>Read a routed turn with thinking, grouped lookups, and an edit.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/codex-chat.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/codex-chat.webp" loading="lazy" decoding="async" alt="Codex transcript in Yume. Read native Codex tool results and the review summary.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Cobalt</span>
+            <a href="../assets/screenshots/chat.webp?v=window-20261201" aria-label="Open the original screenshot of claude transcript">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/chat.webp?v=window-20261201" alt="Claude transcript in Yume. Read a routed turn with thinking, grouped lookups, and an edit." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-codex-chat">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Codex transcript</h3>
             <p>Read native Codex tool results and the review summary.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/inline-diff.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/inline-diff.webp" loading="lazy" decoding="async" alt="Inline diffs in Yume. Open a change to compare the lines the model replaced.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Arctic</span>
+            <a href="../assets/screenshots/codex-chat.webp?v=window-20261201" aria-label="Open the original screenshot of codex transcript">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/codex-chat.webp?v=window-20261201" alt="Codex transcript in Yume. Read native Codex tool results and the review summary." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-inline-diff">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Inline diffs</h3>
             <p>Open a change to compare the lines the model replaced.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/terminal.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/terminal.webp" loading="lazy" decoding="async" alt="Terminal output in Yume. Show commands, live output, and elapsed time in the same block.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Cobalt</span>
+            <a href="../assets/screenshots/inline-diff.webp?v=window-20261201" aria-label="Open the original screenshot of inline diffs">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/inline-diff.webp?v=window-20261201" alt="Inline diffs in Yume. Open a change to compare the lines the model replaced." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-terminal">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Terminal output</h3>
             <p>Show commands, live output, and elapsed time in the same block.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/streaming.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/streaming.webp" loading="lazy" decoding="async" alt="Live turn in Yume. See available thinking and tool activity as the turn runs.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Burnt</span>
+            <a href="../assets/screenshots/terminal.webp?v=window-20261201" aria-label="Open the original screenshot of terminal output">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/terminal.webp?v=window-20261201" alt="Terminal output in Yume. Show commands, live output, and elapsed time in the same block." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-streaming">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Live turn</h3>
             <p>See available thinking and tool activity as the turn runs.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/question.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/question.webp" loading="lazy" decoding="async" alt="Inline questions in Yume. Choose an answer while the agent waits in the chat.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Synth</span>
+            <a href="../assets/screenshots/streaming.webp?v=window-20261201" aria-label="Open the original screenshot of live turn">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/streaming.webp?v=window-20261201" alt="Live turn in Yume. See available thinking and tool activity as the turn runs." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-question">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Inline questions</h3>
             <p>Choose an answer while the agent waits in the chat.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/rollback.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/rollback.webp" loading="lazy" decoding="async" alt="Rollback options in Yume. Choose whether to rewind messages and restore recorded files.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Paper</span>
+            <a href="../assets/screenshots/question.webp?v=window-20261201" aria-label="Open the original screenshot of inline questions">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/question.webp?v=window-20261201" alt="Inline questions in Yume. Choose an answer while the agent waits in the chat." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-rollback">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Rollback options</h3>
             <p>Choose whether to rewind messages and restore recorded files.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/compaction.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/compaction.webp" loading="lazy" decoding="async" alt="Context compaction in Yume. Read the handoff summary before continuing the conversation.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Bourbon</span>
+            <a href="../assets/screenshots/rollback.webp?v=window-20261201" aria-label="Open the original screenshot of rollback options">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/rollback.webp?v=window-20261201" alt="Rollback options in Yume. Choose whether to rewind messages and restore recorded files." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-compaction">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Context compaction</h3>
             <p>Read the handoff summary before continuing the conversation.</p>
-          </figcaption>
-        </figure>
-      </div>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Olive</span>
+            <a href="../assets/screenshots/compaction.webp?v=window-20261201" aria-label="Open the original screenshot of context compaction">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/compaction.webp?v=window-20261201" alt="Context compaction in Yume. Read the handoff summary before continuing the conversation." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
     </section>
 
-    <section class="gallery-section" id="providers" data-gallery-group>
-      <h2>Models and providers</h2>
-      <div class="gallery-grid">
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/router.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/router.webp" loading="lazy" decoding="async" alt="Router builder in Yume. Set model bands, thinking bands, and helper pools for each route.">
-          </a>
-          <figcaption>
+    <section class="site-width gallery-section" id="providers" aria-labelledby="providers-heading">
+      <h2 id="providers-heading">Models and providers</h2>
+      <nav class="view-jumps" aria-label="Models and providers views">
+        <a href="#view-router">Router builder</a>
+        <a href="#view-route-trace">Route details</a>
+        <a href="#view-model-tools">Model &amp; tools</a>
+        <a href="#view-model-pinned">Pinned model and thinking effort</a>
+        <a href="#view-codex-controls">Codex controls</a>
+        <a href="#view-providers">Provider settings</a>
+        <a href="#view-claude-login">Claude sign-in</a>
+      </nav>
+
+      <figure class="window-figure gallery-view" id="view-router">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Router builder</h3>
-            <p>Set model bands, thinking bands, and helper pools for each route.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/route-trace.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/route-trace.webp" loading="lazy" decoding="async" alt="Route details in Yume. Open the route row to see the rating, ladder, and selected model.">
-          </a>
-          <figcaption>
+            <p>Drag model and thinking dividers, save presets, and choose the helpers a route can use.</p>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Ochre</span>
+            <a href="../assets/screenshots/router.webp?v=window-20261201" aria-label="Open the original screenshot of router builder">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/router.webp?v=window-20261201" alt="Router builder in Yume. Set model bands, thinking bands, and helper pools for each route." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-route-trace">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Route details</h3>
             <p>Open the route row to see the rating, ladder, and selected model.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/model-tools.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/model-tools.webp" loading="lazy" decoding="async" alt="Model &amp; tools in Yume. Select a Yume route or open the router builder.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Grove</span>
+            <a href="../assets/screenshots/route-trace.webp?v=window-20261201" aria-label="Open the original screenshot of route details">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/route-trace.webp?v=window-20261201" alt="Route details in Yume. Open the route row to see the rating, ladder, and selected model." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-model-tools">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Model &amp; tools</h3>
-            <p>Select a Yume route or open the router builder.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/model-pinned.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/model-pinned.webp" loading="lazy" decoding="async" alt="Pinned model in Yume. Pick a fixed model and adjust the available effort levels.">
-          </a>
-          <figcaption>
-            <h3>Pinned model</h3>
-            <p>Pick a fixed model and adjust the available effort levels.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/codex-controls.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/codex-controls.webp" loading="lazy" decoding="async" alt="Codex controls in Yume. Use the active Codex model’s native actions and response options.">
-          </a>
-          <figcaption>
+            <p>Choose a provider and model, or use Yume’s automatic routes. Change tool access from the same dialog.</p>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Yume</span>
+            <a href="../assets/screenshots/model-tools.webp?v=window-20261201" aria-label="Open the original screenshot of model &amp; tools">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/model-tools.webp?v=window-20261201" alt="Model &amp; tools in Yume. Select a Yume route or open the router builder." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-model-pinned">
+        <figcaption class="gallery-caption">
+          <div>
+            <h3>Pinned model and thinking effort</h3>
+            <p>The effort control beside a pinned model shows the levels available for the next turn.</p>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Synth</span>
+            <a href="../assets/screenshots/model-pinned.webp?v=window-20261201" aria-label="Open the original screenshot of pinned model and thinking effort">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/model-pinned.webp?v=window-20261201" alt="Full Yume window with the pinned model and its thinking effort menu open in the composer" width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-codex-controls">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Codex controls</h3>
             <p>Use the active Codex model’s native actions and response options.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/providers.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/providers.webp" loading="lazy" decoding="async" alt="Provider settings in Yume. Enable providers, check CLI detection, and choose models.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Mint</span>
+            <a href="../assets/screenshots/codex-controls.webp?v=window-20261201" aria-label="Open the original screenshot of codex controls">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/codex-controls.webp?v=window-20261201" alt="Codex controls in Yume. Use the active Codex model’s native actions and response options." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-providers">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Provider settings</h3>
             <p>Enable providers, check CLI detection, and choose models.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/claude-login.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/claude-login.webp" loading="lazy" decoding="async" alt="Claude sign-in in Yume. Open the browser sign-in flow or paste a code when the CLI asks.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Luna</span>
+            <a href="../assets/screenshots/providers.webp?v=window-20261201" aria-label="Open the original screenshot of provider settings">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/providers.webp?v=window-20261201" alt="Provider settings in Yume. Enable providers, check CLI detection, and choose models." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-claude-login">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Claude sign-in</h3>
             <p>Open the browser sign-in flow or paste a code when the CLI asks.</p>
-          </figcaption>
-        </figure>
-      </div>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Classic</span>
+            <a href="../assets/screenshots/claude-login.webp?v=window-20261201" aria-label="Open the original screenshot of claude sign-in">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/claude-login.webp?v=window-20261201" alt="Claude sign-in in Yume. Open the browser sign-in flow or paste a code when the CLI asks." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
     </section>
 
-    <section class="gallery-section" id="background" data-gallery-group>
-      <h2>Agents and background work</h2>
-      <div class="gallery-grid">
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/agent-transcript.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/agent-transcript.webp" loading="lazy" decoding="async" alt="Agent report in Yume. Read a subagent’s result where it returned to the conversation.">
-          </a>
-          <figcaption>
+    <section class="site-width gallery-section" id="background" aria-labelledby="background-heading">
+      <h2 id="background-heading">Agents and background work</h2>
+      <nav class="view-jumps" aria-label="Agents and background work views">
+        <a href="#view-agent-transcript">Agent report</a>
+        <a href="#view-agents">Agent definitions</a>
+        <a href="#view-background-processes">Background processes</a>
+        <a href="#view-background-agents">Background agents</a>
+        <a href="#view-process-tree">Process tree</a>
+        <a href="#view-schedule">Scheduled prompts</a>
+        <a href="#view-loop">Loop status</a>
+        <a href="#view-recovery">Recovered run</a>
+      </nav>
+
+      <figure class="window-figure gallery-view" id="view-agent-transcript">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Agent report</h3>
             <p>Read a subagent’s result where it returned to the conversation.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/agents.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/agents.webp" loading="lazy" decoding="async" alt="Agent definitions in Yume. Browse available agent roles and their descriptions.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Mint</span>
+            <a href="../assets/screenshots/agent-transcript.webp?v=window-20261201" aria-label="Open the original screenshot of agent report">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/agent-transcript.webp?v=window-20261201" alt="Agent report in Yume. Read a subagent’s result where it returned to the conversation." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-agents">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Agent definitions</h3>
             <p>Browse available agent roles and their descriptions.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/background-processes.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/background-processes.webp" loading="lazy" decoding="async" alt="Background processes in Yume. Check a running job, read its command, or stop it from the status bar.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Slate</span>
+            <a href="../assets/screenshots/agents.webp?v=window-20261201" aria-label="Open the original screenshot of agent definitions">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/agents.webp?v=window-20261201" alt="Agent definitions in Yume. Browse available agent roles and their descriptions." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-background-processes">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Background processes</h3>
             <p>Check a running job, read its command, or stop it from the status bar.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/background-agents.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/background-agents.webp" loading="lazy" decoding="async" alt="Background agents in Yume. See a tab’s queued or running agents and completed jobs.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Mint</span>
+            <a href="../assets/screenshots/background-processes.webp?v=window-20261201" aria-label="Open the original screenshot of background processes">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/background-processes.webp?v=window-20261201" alt="Background processes in Yume. Check a running job, read its command, or stop it from the status bar." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-background-agents">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Background agents</h3>
             <p>See a tab’s queued or running agents and completed jobs.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/process-tree.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/process-tree.webp" loading="lazy" decoding="async" alt="Process tree in Yume. Inspect the processes attributed to a tab.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Grove</span>
+            <a href="../assets/screenshots/background-agents.webp?v=window-20261201" aria-label="Open the original screenshot of background agents">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/background-agents.webp?v=window-20261201" alt="Background agents in Yume. See a tab’s queued or running agents and completed jobs." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-process-tree">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Process tree</h3>
             <p>Inspect the processes attributed to a tab.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/schedule.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/schedule.webp" loading="lazy" decoding="async" alt="Scheduled prompts in Yume. Check when a prompt will run and edit or cancel its entry.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Cobalt</span>
+            <a href="../assets/screenshots/process-tree.webp?v=window-20261201" aria-label="Open the original screenshot of process tree">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/process-tree.webp?v=window-20261201" alt="Process tree in Yume. Inspect the processes attributed to a tab." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-schedule">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Scheduled prompts</h3>
             <p>Check when a prompt will run and edit or cancel its entry.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/loop.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/loop.webp" loading="lazy" decoding="async" alt="Loop status showing the iteration, interval, and prompt">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Arctic</span>
+            <a href="../assets/screenshots/schedule.webp?v=window-20261201" aria-label="Open the original screenshot of scheduled prompts">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/schedule.webp?v=window-20261201" alt="Scheduled prompts in Yume. Check when a prompt will run and edit or cancel its entry." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-loop">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Loop status</h3>
             <p>Inspect a repeating task and pause, edit, or stop it from the context bar.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/recovery.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/recovery.webp" loading="lazy" decoding="async" alt="Recovered run in Yume. See when Yume is following the transcript of a CLI that survived.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Bourbon</span>
+            <a href="../assets/screenshots/loop.webp?v=window-20261201" aria-label="Open the original screenshot of loop status">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/loop.webp?v=window-20261201" alt="Loop status showing the iteration, interval, and prompt" width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-recovery">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Recovered run</h3>
             <p>See when Yume is following the transcript of a CLI that survived.</p>
-          </figcaption>
-        </figure>
-      </div>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Cloud</span>
+            <a href="../assets/screenshots/recovery.webp?v=window-20261201" aria-label="Open the original screenshot of recovered run">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/recovery.webp?v=window-20261201" alt="Recovered run in Yume. See when Yume is following the transcript of a CLI that survived." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
     </section>
 
-    <section class="gallery-section" id="usage" data-gallery-group>
-      <h2>Context and usage</h2>
-      <div class="gallery-grid">
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/analytics.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/analytics.webp" loading="lazy" decoding="async" alt="Usage analytics in Yume. Break recorded usage down by time and model.">
-          </a>
-          <figcaption>
+    <section class="site-width gallery-section" id="usage" aria-labelledby="usage-heading">
+      <h2 id="usage-heading">Context and usage</h2>
+      <nav class="view-jumps" aria-label="Context and usage views">
+        <a href="#view-analytics">Usage analytics</a>
+        <a href="#view-project-usage">Project usage</a>
+        <a href="#view-session-usage">Session statistics</a>
+      </nav>
+
+      <figure class="window-figure gallery-view" id="view-analytics">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Usage analytics</h3>
             <p>Break recorded usage down by time and model.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/project-usage.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/project-usage.webp" loading="lazy" decoding="async" alt="Project usage in Yume. Compare recorded token and cost estimates across projects.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Grove</span>
+            <a href="../assets/screenshots/analytics.webp?v=window-20261201" aria-label="Open the original screenshot of usage analytics">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/analytics.webp?v=window-20261201" alt="Usage analytics in Yume. Break recorded usage down by time and model." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-project-usage">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Project usage</h3>
             <p>Compare recorded token and cost estimates across projects.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/session-usage.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/session-usage.webp" loading="lazy" decoding="async" alt="Session statistics in Yume. Inspect account meters and the current conversation’s context use.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Paper</span>
+            <a href="../assets/screenshots/project-usage.webp?v=window-20261201" aria-label="Open the original screenshot of project usage">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/project-usage.webp?v=window-20261201" alt="Project usage in Yume. Compare recorded token and cost estimates across projects." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-session-usage">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Session statistics</h3>
             <p>Inspect account meters and the current conversation’s context use.</p>
-          </figcaption>
-        </figure>
-      </div>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Ochre</span>
+            <a href="../assets/screenshots/session-usage.webp?v=window-20261201" aria-label="Open the original screenshot of session statistics">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/session-usage.webp?v=window-20261201" alt="Session statistics in Yume. Inspect account meters and the current conversation’s context use." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
     </section>
 
-    <section class="gallery-section" id="preferences" data-gallery-group>
-      <h2>Settings and shortcuts</h2>
-      <div class="gallery-grid">
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/settings.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/settings.webp" loading="lazy" decoding="async" alt="General settings in Yume. Set session behavior, notifications, and Claude usage guards.">
-          </a>
-          <figcaption>
+    <section class="site-width gallery-section" id="preferences" aria-labelledby="preferences-heading">
+      <h2 id="preferences-heading">Settings and shortcuts</h2>
+      <nav class="view-jumps" aria-label="Settings and shortcuts views">
+        <a href="#view-settings">General settings</a>
+        <a href="#view-appearance">Appearance</a>
+        <a href="#view-plugins">Plugins</a>
+        <a href="#view-palette">Command palette</a>
+        <a href="#view-shortcuts">Keyboard reference</a>
+        <a href="#view-fonts">Font picker</a>
+        <a href="#view-instructions">Project instructions</a>
+        <a href="#view-upgrade">License activation</a>
+      </nav>
+
+      <figure class="window-figure gallery-view" id="view-settings">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>General settings</h3>
             <p>Set session behavior, notifications, and Claude usage guards.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/appearance.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/appearance.webp" loading="lazy" decoding="async" alt="Appearance in Yume. Adjust the theme, type, colors, and display settings.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Slate</span>
+            <a href="../assets/screenshots/settings.webp?v=window-20261201" aria-label="Open the original screenshot of general settings">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/settings.webp?v=window-20261201" alt="General settings in Yume. Set session behavior, notifications, and Claude usage guards." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-appearance">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Appearance</h3>
             <p>Adjust the theme, type, colors, and display settings.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/plugins.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/plugins.webp" loading="lazy" decoding="async" alt="Plugins in Yume. Inspect and enable installed plugins.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Paper</span>
+            <a href="../assets/screenshots/appearance.webp?v=window-20261201" aria-label="Open the original screenshot of appearance">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/appearance.webp?v=window-20261201" alt="Appearance in Yume. Adjust the theme, type, colors, and display settings." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-plugins">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Plugins</h3>
             <p>Inspect and enable installed plugins.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/palette.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/palette.webp" loading="lazy" decoding="async" alt="Command palette in Yume. Search for an action from anywhere in the workspace.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Mint</span>
+            <a href="../assets/screenshots/plugins.webp?v=window-20261201" aria-label="Open the original screenshot of plugins">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/plugins.webp?v=window-20261201" alt="Plugins in Yume. Inspect and enable installed plugins." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-palette">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Command palette</h3>
             <p>Search for an action from anywhere in the workspace.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/shortcuts.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/shortcuts.webp" loading="lazy" decoding="async" alt="Keyboard reference in Yume. Find the shortcuts for panes, chat, and navigation.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Synth</span>
+            <a href="../assets/screenshots/palette.webp?v=window-20261201" aria-label="Open the original screenshot of command palette">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/palette.webp?v=window-20261201" alt="Command palette in Yume. Search for an action from anywhere in the workspace." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-shortcuts">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Keyboard reference</h3>
             <p>Find the shortcuts for panes, chat, and navigation.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/fonts.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/fonts.webp" loading="lazy" decoding="async" alt="Font picker in Yume. Preview and select a font for the interface.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Cloud</span>
+            <a href="../assets/screenshots/shortcuts.webp?v=window-20261201" aria-label="Open the original screenshot of keyboard reference">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/shortcuts.webp?v=window-20261201" alt="Keyboard reference in Yume. Find the shortcuts for panes, chat, and navigation." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-fonts">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Font picker</h3>
             <p>Preview and select a font for the interface.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/instructions.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/instructions.webp" loading="lazy" decoding="async" alt="Project instructions in Yume. Edit project instructions from the desktop workspace.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Luna</span>
+            <a href="../assets/screenshots/fonts.webp?v=window-20261201" aria-label="Open the original screenshot of font picker">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/fonts.webp?v=window-20261201" alt="Font picker in Yume. Preview and select a font for the interface." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-instructions">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>Project instructions</h3>
             <p>Edit project instructions from the desktop workspace.</p>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a href="../assets/screenshots/upgrade.webp" class="shot-link" data-shot>
-            <img src="../assets/screenshots/upgrade.webp" loading="lazy" decoding="async" alt="License activation in Yume. Choose a Pro tier or enter a license key.">
-          </a>
-          <figcaption>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Cobalt</span>
+            <a href="../assets/screenshots/instructions.webp?v=window-20261201" aria-label="Open the original screenshot of project instructions">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/instructions.webp?v=window-20261201" alt="Project instructions in Yume. Edit project instructions from the desktop workspace." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
+
+      <figure class="window-figure gallery-view" id="view-upgrade">
+        <figcaption class="gallery-caption">
+          <div>
             <h3>License activation</h3>
             <p>Choose a Pro tier or enter a license key.</p>
-          </figcaption>
-        </figure>
-      </div>
+          </div>
+          <div class="caption-actions">
+            <span class="gallery-theme">Yume</span>
+            <a href="../assets/screenshots/upgrade.webp?v=window-20261201" aria-label="Open the original screenshot of license activation">Original <span aria-hidden="true">↗</span></a>
+          </div>
+        </figcaption>
+        <div class="window-media">
+          <img src="../assets/screenshots/upgrade.webp?v=window-20261201" alt="License activation in Yume. Choose a Pro tier or enter a license key." width="2880" height="1700" loading="lazy" decoding="async">
+        </div>
+      </figure>
     </section>
   </main>
 
   <footer class="site-footer site-width">
     <a href="../" class="brand"><img src="../assets/yume.png" width="26" height="26" alt="">yume</a>
     <nav aria-label="Resources">
+      <a href="#all">Gallery top <span aria-hidden="true">↑</span></a>
       <a href="../docs/">Docs</a>
-      <a href="../docs/changelog.html">Release notes</a>
       <a href="https://github.com/aofp/yume/issues">Issues</a>
       <a href="https://discord.gg/RhWVqCUnCc">Discord</a>
     </nav>

@@ -50,11 +50,12 @@ def render(name, title, article):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
   <meta name="description" content="{escape(title)} in the Yume desktop guide.">
   <title>{escape(title)} · Yume</title>
   <link rel="icon" href="../assets/yume.png">
-  <link rel="stylesheet" href="../site.css">
-  <script defer src="../site.js"></script>
+  <link rel="stylesheet" href="../site.css?v=window-20261201">
+  <script defer src="../site.js?v=window-20261201"></script>
 </head>
 <body{marker}>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -66,7 +67,7 @@ def render(name, title, article):
         <a href="../gallery/">Gallery</a>
         <a href="./" aria-current="page">Docs</a>
       </nav>
-      <a href="../#releases" class="button button-small">Download <span aria-hidden="true">↓</span></a>
+      <a href="../#releases" class="header-download">Download <span aria-hidden="true">↓</span></a>
     </div>
   </header>
   <div class="site-width guide-layout">
