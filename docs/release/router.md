@@ -2,7 +2,7 @@
 
 The **yume** selection lets you choose a route for a tab. Yume estimates each request’s difficulty on a 1–100 scale, then uses the route’s model and thinking bands, provider availability, and account usage to pick a turn. Pin a specific model in **Model & tools** when the task calls for a fixed choice.
 
-![Yume router builder with model ladders, thinking bands, and helper pools](../../assets/screenshots/router.webp?v=window-20261201)
+![Yume router builder with model ladders, thinking bands, and helper pools](../../assets/screenshots/router.webp?v=windows-native-20261201)
 
 ## Choose a route
 

@@ -12,21 +12,20 @@ function setUpWindowPreviews() {
   for (const figure of document.querySelectorAll('[data-theme-preview], [data-demo]')) {
     const image = figure.querySelector('img');
     const original = figure.querySelector('[data-original]');
-    const themeLabel = figure.querySelector('[data-active-theme]');
+    const active = figure.querySelector('[data-theme][aria-current]')?.dataset.name;
     const demoLink = figure.querySelector('.demo-link');
     const themes = [];
     let still = image.src;
     let stillAlt = image.alt;
-    let active = themeLabel?.textContent;
     let currentTheme = null;
     let playing = false;
     let toggle;
 
     function display() {
+      image.loading = 'eager';
       image.src = playing ? demoLink.href : still;
       image.alt = playing ? toggle.getAttribute('aria-label') : stillAlt;
       if (original && original.href !== still) original.href = still;
-      if (themeLabel) themeLabel.textContent = playing ? themes[0].name : active;
       if (toggle) {
         toggle.textContent = playing ? 'Stop demo' : toggle.getAttribute('aria-label');
         toggle.setAttribute('aria-pressed', String(playing));
@@ -46,7 +45,6 @@ function setUpWindowPreviews() {
       theme.button.addEventListener('click', () => {
         playing = false;
         currentTheme = theme;
-        active = name;
         still = theme.href;
         stillAlt = `Full Yume window in ${name}, with Claude Code applying a fix and Codex reviewing in a separate worktree`;
         display();
@@ -72,6 +70,61 @@ function setUpWindowPreviews() {
         }
       });
     }
+  }
+}
+
+function setUpScreenshotScale() {
+  const previews = new Map();
+  const observer = new ResizeObserver(entries => {
+    for (const { target } of entries) previews.get(target)();
+  });
+
+  for (const figure of document.querySelectorAll('.window-figure')) {
+    const original = figure.querySelector('[data-original]');
+    const media = figure.querySelector('.window-media');
+    const image = media?.querySelector('img');
+    if (!original || !image) continue;
+
+    const nativeWidth = Number(image.getAttribute('width'));
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'screenshot-scale';
+    button.textContent = '100%';
+    button.setAttribute('aria-label', 'Show screenshot at 100%');
+    media.id = (figure.id || 'screenshot-' + previews.size) + '-image';
+    button.setAttribute('aria-controls', media.id);
+    original.before(button);
+
+    const update = () => {
+      button.hidden = !media.hasAttribute('data-actual-size') && media.clientWidth >= nativeWidth;
+    };
+    function setActualSize(actual) {
+      media.toggleAttribute('data-actual-size', actual);
+      button.textContent = actual ? 'Fit' : '100%';
+      button.setAttribute('aria-label', actual ? 'Fit screenshot to the page' : 'Show screenshot at 100%');
+      if (actual) {
+        media.tabIndex = 0;
+        media.setAttribute('role', 'region');
+        media.setAttribute('aria-label', 'Screenshot at actual size. Scroll to pan. Press Escape to fit.');
+        figure.scrollIntoView({ block: 'start' });
+        media.focus({ preventScroll: true });
+      } else {
+        media.removeAttribute('tabindex');
+        media.removeAttribute('role');
+        media.removeAttribute('aria-label');
+        media.scrollTo(0, 0);
+        (media.clientWidth >= nativeWidth ? original : button).focus();
+      }
+      update();
+    }
+
+    button.addEventListener('click', () => setActualSize(!media.hasAttribute('data-actual-size')));
+    media.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && media.hasAttribute('data-actual-size')) setActualSize(false);
+    });
+    previews.set(media, update);
+    observer.observe(media);
+    update();
   }
 }
 
@@ -150,5 +203,6 @@ function followLegacyGuideLink() {
 
 followLegacyGuideLink();
 setUpWindowPreviews();
+setUpScreenshotScale();
 markGallerySection();
 loadDownloads();

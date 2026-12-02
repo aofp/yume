@@ -54,8 +54,8 @@ def render(name, title, article):
   <meta name="description" content="{escape(title)} in the Yume desktop guide.">
   <title>{escape(title)} · Yume</title>
   <link rel="icon" href="../assets/yume.png">
-  <link rel="stylesheet" href="../site.css?v=window-20261201">
-  <script defer src="../site.js?v=window-20261201"></script>
+  <link rel="stylesheet" href="../site.css?v=windows-native-20261201">
+  <script defer src="../site.js?v=windows-native-20261201"></script>
 </head>
 <body{marker}>
   <a class="skip-link" href="#main">Skip to content</a>
