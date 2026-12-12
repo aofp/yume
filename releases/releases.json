@@ -1,8 +1,33 @@
 {
   "product": "yume",
-  "latest": "0.57.0",
+  "latest": "0.57.1",
   "baseUrl": "https://github.com/aofp/yume/releases/download/",
   "releases": [
+    {
+      "version": "0.57.1",
+      "date": "2026-12-12",
+      "notes": "0ac408d9 release 0.57.1: support codex gpt-6.3 astra\n0d2a4cd2 refresh yume 0.57 documentation",
+      "downloads": {
+        "linux_rpm_arm": "yume-0.57.1-1.aarch64.rpm",
+        "linux_rpm": "yume-0.57.1-1.x86_64.rpm",
+        "linux_deb": "yume_0.57.1_amd64.deb",
+        "windows_arm": "yume_0.57.1_arm64-setup.exe",
+        "linux_deb_arm": "yume_0.57.1_arm64.deb",
+        "mac_arm": "yume_0.57.1_arm64.pkg",
+        "windows": "yume_0.57.1_x64-setup.exe",
+        "mac": "yume_0.57.1_x64.pkg"
+      },
+      "checksums": {
+        "linux_rpm_arm": "13be690ba1e97c2ab5dc43cbc3acd907670cfd696aab2e6416db079ee47c86f7",
+        "linux_rpm": "7557fc93d9a5ba838ff0f6643341ddab64a546d18f214dd809a12982e0d19379",
+        "linux_deb": "40cb08942cc0cd8b3eb40d197a1ae7e086f53453a6c45035513da953e9d9a544",
+        "windows_arm": "2a943249637ac77fc8f696b0e88579ca3da61b691391dccc22a93f17efb4eef4",
+        "linux_deb_arm": "9f45ab897c84cc3c00239d521b19887742e6a6599ed49a183c20460f898700c1",
+        "mac_arm": "459eb92020bc078be7b707cf59cee0a326dde18468b386074f7f34cf9ebc40ea",
+        "windows": "b5500147e99baef7b98e0cf282ff746843067dd66143d4ed1926bb0815f2c26b",
+        "mac": "1150fd45e32fbc618df37b40f043e8eb400ce87baa8c442e1554da0becf5ef09"
+      }
+    },
     {
       "version": "0.57.0",
       "date": "2026-11-30",
