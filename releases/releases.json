@@ -1,8 +1,33 @@
 {
   "product": "yume",
-  "latest": "0.58.3",
+  "latest": "0.60.1",
   "baseUrl": "https://github.com/aofp/yume/releases/download/",
   "releases": [
+    {
+      "version": "0.60.1",
+      "date": "2026-12-31",
+      "notes": "074d80fe test: load the lazy changes panel before waiting for it\nd4992b02 release 0.60.1: rebuilt interface, changes panel with commit and push, going back can undo the agent's file edits, claude plugin marketplaces in settings, tabs in the title row, f4 jumps to the tab that needs you, lighter drawing with many agents, fixed the 4 GB page crash, fixed input that lagged by seconds",
+      "downloads": {
+        "linux_rpm_arm": "yume-0.60.1-1.aarch64.rpm",
+        "linux_rpm": "yume-0.60.1-1.x86_64.rpm",
+        "linux_deb": "yume_0.60.1_amd64.deb",
+        "windows_arm": "yume_0.60.1_arm64-setup.exe",
+        "linux_deb_arm": "yume_0.60.1_arm64.deb",
+        "mac_arm": "yume_0.60.1_arm64.pkg",
+        "windows": "yume_0.60.1_x64-setup.exe",
+        "mac": "yume_0.60.1_x64.pkg"
+      },
+      "checksums": {
+        "linux_rpm_arm": "5bc54d4058b9cf62d4e2f0b62106a71618cbbf7665019b53ca5a211494c6955a",
+        "linux_rpm": "0f5267e29a5ee25e128be4d8c2b26c6f203eb7e7a6917438371f9a60914cfb54",
+        "linux_deb": "8abd41725ad44a78554b60a71ae4a0bdc6271c057e2ea41728a4ea65943412ae",
+        "windows_arm": "76b3da02faabef8358b819174f7357b9391cdff92c93f860996b90a8c6312b61",
+        "linux_deb_arm": "e94cda96b6c9f96ee413f49314f7dbccf7488623d20a430c54327d6a13e40a9b",
+        "mac_arm": "c6cf37ff7b224b08aae98aa9980023f41533aed04ac15c14ebf3ea304bf21018",
+        "windows": "d18a9d2f546fd69820541a484728c8679515d973bb96b90440e1cb0ad795b8bc",
+        "mac": "a93b019cab6f2ca63d144a26e5e26404e2c25c3c7faf120a12efff94f9e96f8c"
+      }
+    },
     {
       "version": "0.58.3",
       "date": "2026-12-21",
